@@ -109,6 +109,7 @@ export default function ResponsiveMenu({
       {isMenuOpen ? (
         <div
           className='menu-overlay open'
+          data-testid='menu-overlay'
           onClick={onToggleMenu}
           onKeyDown={onHandleKeyDown}
           tabIndex={0}
