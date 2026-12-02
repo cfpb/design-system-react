@@ -43,7 +43,7 @@ describe('ResponsiveMenu', () => {
     renderWithScope(<ResponsiveMenu links={ExampleLinks} />);
 
     // Menu is rendered
-    const menuToggle = screen.getAllByRole('button')[0];
+    const menuToggle = screen.getByTestId('menu-toggle');
     expect(menuToggle).toBeInTheDocument();
     expect(screen.getByRole('navigation')).toBeInTheDocument();
 
@@ -56,7 +56,7 @@ describe('ResponsiveMenu', () => {
     resizeScreenSize();
 
     renderWithScope(<ResponsiveMenu links={ExampleLinks} />);
-    const menuToggle = screen.getAllByRole('button')[0];
+    const menuToggle = screen.getByTestId('menu-toggle');
     const navItems = screen.getByRole('navigation');
     expect(navItems).not.toHaveClass('open');
     expect(menuToggle).toHaveAttribute('aria-expanded', 'false');
@@ -76,10 +76,10 @@ describe('ResponsiveMenu', () => {
 
   it('closes menu when clicking overlay', () => {
     renderWithScope(<ResponsiveMenu links={ExampleLinks} />);
-    const menuToggle = screen.getAllByRole('button')[0];
+    const menuToggle = screen.getByTestId('menu-toggle');
     fireEvent.click(menuToggle);
 
-    const overlay = screen.getByLabelText('Close menu');
+    const overlay = screen.getByTestId('menu-overlay');
     fireEvent.click(overlay);
 
     expect(screen.getByRole('navigation')).not.toHaveClass('open');
@@ -87,7 +87,7 @@ describe('ResponsiveMenu', () => {
 
   it('closes menu when clicking a link', () => {
     renderWithScope(<ResponsiveMenu links={ExampleLinks} />);
-    const menuToggle = screen.getAllByRole('button')[0];
+    const menuToggle = screen.getByTestId('menu-toggle');
     fireEvent.click(menuToggle);
 
     const link = screen.getAllByRole('link', { name: 'Link' })[0];
