@@ -1,5 +1,5 @@
 import '@testing-library/jest-dom';
-import { render, screen } from '@testing-library/react';
+import { fireEvent, render, screen, within } from '@testing-library/react';
 import { Expandable } from './expandable';
 import { ExpandableGroup } from './expandable-group';
 
@@ -22,6 +22,33 @@ const expectAllInitialized = (): void => {
   }
 };
 
+const headerButton = (header: string): HTMLElement =>
+  screen.getByRole('button', { name: new RegExp(header) });
+
+// The design system sets aria-expanded when the max-height transition ends.
+// jsdom does not fire that event, so finish the same event the DS listens for.
+const finishOpenTransition = (header: string): void => {
+  const content = screen
+    .getAllByTestId('expandable-content')
+    .find((element) => within(element).queryByText(`${header} content`));
+  if (!content) {
+    throw new Error(`Missing content for ${header}`);
+  }
+  const style = content.style as CSSStyleDeclaration & {
+    WebkitTransition?: string;
+  };
+  const eventName =
+    style.WebkitTransition === undefined
+      ? 'transitionend'
+      : 'webkitTransitionEnd';
+  content.dispatchEvent(
+    new TransitionEvent(eventName, {
+      propertyName: 'max-height',
+      bubbles: true,
+    }),
+  );
+};
+
 describe('<ExpandableGroup />', () => {
   it('initializes the expandables it renders with', () => {
     render(renderGroup(['First', 'Second']));
@@ -36,6 +63,20 @@ describe('<ExpandableGroup />', () => {
       expectAllInitialized();
     },
   );
+
+  it('closes the open item when a late-added accordion item opens', () => {
+    const { rerender } = render(renderGroup(['First'], true));
+    rerender(renderGroup(['First', 'Second'], true));
+
+    fireEvent.click(headerButton('First'));
+    finishOpenTransition('First');
+    expect(headerButton('First')).toHaveAttribute('aria-expanded', 'true');
+
+    fireEvent.click(headerButton('Second'));
+    expect(headerButton('First')).toHaveAttribute('aria-expanded', 'false');
+    finishOpenTransition('Second');
+    expect(headerButton('Second')).toHaveAttribute('aria-expanded', 'true');
+  });
 
   it('initializes expandables that are re-added after being removed', () => {
     const { rerender } = render(renderGroup(['First', 'Second'], true));

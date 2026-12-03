@@ -63,10 +63,10 @@ export const ExpandableGroup: FC<ExpandableGroupProperties> = ({
   });
   return (
     <div
-      ref={groupReference}
       id={groupId}
       className={classnames(cname)}
       {...properties}
+      ref={groupReference}
     >
       {childrenWithProperties}
     </div>
