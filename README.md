@@ -155,10 +155,10 @@ Still not every DS module (for example cards). Pattern B apps get remaining DS c
 
 Built from [`src/assets/styles/dsr-styles.ts`](src/assets/styles/dsr-styles.ts):
 
-| Area                                                                                                                      | Notes                                                                |
-| ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
-| `Tab` / `TabList` / `TabPanel`                                                                                            | DSR-only until Tabs land in `cfpb-design-system`                     |
-| banner, breadcrumb, fieldset, footer, grid, header, hero, layout, link, secondary-nav, skip-nav, table, text-input        | React-authored overrides / chrome not shipped by DS `dist/index.css` |
+| Area                                                                                                               | Notes                                                                |
+| ------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------- |
+| `Tab` / `TabList` / `TabPanel`                                                                                     | DSR-only until Tabs land in `cfpb-design-system`                     |
+| banner, breadcrumb, fieldset, footer, grid, header, hero, layout, link, secondary-nav, skip-nav, table, text-input | React-authored overrides / chrome not shipped by DS `dist/index.css` |
 
 ### Other options (advanced)
 

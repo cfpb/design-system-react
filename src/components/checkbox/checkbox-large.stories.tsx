@@ -98,6 +98,6 @@ export const Indeterminate: Story = {
     id: 'indeterminate',
     label: 'Indeterminate',
     isIndeterminate: true,
-    isLarge: true
+    isLarge: true,
   },
 };

@@ -115,9 +115,7 @@ describe('Checkbox', () => {
   });
 
   it('sets aria-checked to mixed in controlled mode when isIndeterminate is true', () => {
-    render(
-      <Checkbox {...defaultProps} checked={false} isIndeterminate />,
-    );
+    render(<Checkbox {...defaultProps} checked={false} isIndeterminate />);
 
     const checkbox = screen.getByTestId(inputTestId);
     expect(checkbox).toHaveAttribute(attributeAria, 'mixed');

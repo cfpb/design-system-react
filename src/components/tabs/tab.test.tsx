@@ -10,10 +10,20 @@ const TabsDemo = () => {
   };
   return (
     <TabList>
-      <Tab id='one' value='one' isActive={activeTab === 'one'} onClick={onClick}>
+      <Tab
+        id='one'
+        value='one'
+        isActive={activeTab === 'one'}
+        onClick={onClick}
+      >
         One tab
       </Tab>
-      <Tab id='two' value='two' isActive={activeTab === 'two'} onClick={onClick}>
+      <Tab
+        id='two'
+        value='two'
+        isActive={activeTab === 'two'}
+        onClick={onClick}
+      >
         Second tab
       </Tab>
       <Tab

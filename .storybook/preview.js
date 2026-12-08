@@ -429,39 +429,6 @@ export const preview = {
       options: viewportOptions,
     },
 
-    options: {
-      // Determines the display order of Stories in the sidebar
-      storySort: {
-        method: 'alphabetical',
-        order: [
-          'Guides',
-          'Components (Verified)',
-          [
-            'Banner (US gov)',
-            'Buttons',
-            'Checkboxes',
-            ['Overview', '*'], // Display the custom Overview page first
-            'Expandables',
-            'Fieldsets',
-            'Headings',
-            'Labels',
-            'Links',
-            'Pagination',
-            'Paragraphs',
-            'Radio buttons',
-            'Tables',
-            'Taglines',
-            'Text inputs',
-            ['Overview', '*'], // Display the custom Overview page first
-            'Text introductions',
-            'Wells',
-          ],
-          'Components (Draft)',
-          '*',
-        ],
-      },
-    },
-
     actions: {},
 
     controls: {
