@@ -1,0 +1,97 @@
+{
+  "components": {
+    "components-draft-breadcrumbs": {
+      "id": "components-draft-breadcrumbs",
+      "path": "./src/components/breadcrumb/breadcrumb.stories.tsx",
+      "name": "Breadcrumb",
+      "description": "Breadcrumbs provide secondary navigation to help users understand where they are in a website.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Breadcrumb",
+        "exportName": "Breadcrumb",
+        "filePath": "src/components/breadcrumb/breadcrumb.tsx",
+        "props": {
+          "crumbs": {
+            "name": "crumbs",
+            "required": true,
+            "type": {
+              "name": "BreadcrumbCrumb[]",
+              "element": {
+                "name": "BreadcrumbCrumb"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbProperties",
+              "fileName": "src/components/breadcrumb/breadcrumb.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbProperties",
+                "fileName": "src/components/breadcrumb/breadcrumb.tsx"
+              }
+            ]
+          },
+          "ariaLabel": {
+            "name": "ariaLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Breadcrumbs'"
+            },
+            "parent": {
+              "name": "BreadcrumbProperties",
+              "fileName": "src/components/breadcrumb/breadcrumb.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbProperties",
+                "fileName": "src/components/breadcrumb/breadcrumb.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "crumbs": {
+          "name": "crumbs",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "BreadcrumbCrumb[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "BreadcrumbCrumb"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "BreadcrumbCrumb[]"
+            }
+          }
+        },
+        "ariaLabel": {
+          "name": "ariaLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Breadcrumbs'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

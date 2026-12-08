@@ -1,0 +1,45 @@
+{
+  "components": {
+    "components-draft-fieldsets": {
+      "id": "components-draft-fieldsets",
+      "name": "Fieldset",
+      "path": "./src/components/fieldset/fieldset.stories.tsx",
+      "import": "import { Checkbox, Fieldset, RadioButton } from '@cfpb/design-system-react';",
+      "stories": {
+        "components-draft-fieldsets--with-checkboxes": {
+          "id": "components-draft-fieldsets--with-checkboxes",
+          "name": "With checkboxes",
+          "snippet": "const WithCheckboxes = (arguments_) => (\n  <form className='o-form'>\n    <div className='o-form__group'>\n      <Fieldset {...arguments_}>\n        <Checkbox\n          id='fieldset-checkbox-1'\n          name='test_checkbox'\n          label='Label'\n        />\n        <Checkbox\n          id='fieldset-checkbox-2'\n          name='test_checkbox'\n          label='Label'\n        />\n      </Fieldset>\n    </div>\n  </form>\n);",
+          "template": [
+            "const WithCheckboxes = (arguments_) => (\n  <form className='o-form'>\n    <div className='o-form__group'>\n      <Fieldset {...arguments_}>\n        <Checkbox\n          id='fieldset-checkbox-1'\n          name='test_checkbox'\n          label='Label'\n        />\n        <Checkbox\n          id='fieldset-checkbox-2'\n          name='test_checkbox'\n          label='Label'\n        />\n      </Fieldset>\n    </div>\n  </form>\n);"
+          ]
+        },
+        "components-draft-fieldsets--with-radio-buttons": {
+          "id": "components-draft-fieldsets--with-radio-buttons",
+          "name": "With radio buttons",
+          "snippet": "const WithRadioButtons = (arguments_) => (\n  <form className='o-form'>\n    <div className='o-form__group'>\n      <Fieldset {...arguments_}>\n        <RadioButton id='fieldset-radio-1' name='test_radio' label='Label' />\n        <RadioButton id='fieldset-radio-2' name='test_radio' label='Label' />\n      </Fieldset>\n    </div>\n  </form>\n);",
+          "template": [
+            "const WithRadioButtons = (arguments_) => (\n  <form className='o-form'>\n    <div className='o-form__group'>\n      <Fieldset {...arguments_}>\n        <RadioButton id='fieldset-radio-1' name='test_radio' label='Label' />\n        <RadioButton id='fieldset-radio-2' name='test_radio' label='Label' />\n      </Fieldset>\n    </div>\n  </form>\n);"
+          ]
+        },
+        "components-draft-fieldsets--large-target-with-checkboxes": {
+          "id": "components-draft-fieldsets--large-target-with-checkboxes",
+          "name": "Large target area with checkboxes",
+          "snippet": "const LargeTargetWithCheckboxes = (arguments_) => (\n  <form className='o-form'>\n    <div className='o-form__group'>\n      <Fieldset {...arguments_}>\n        <Checkbox\n          id='fieldset-checkbox-lg-1'\n          name='test_checkbox_lg'\n          label='Label'\n          isLarge\n        />\n        <Checkbox\n          id='fieldset-checkbox-lg-2'\n          name='test_checkbox_lg'\n          label='Label'\n          isLarge\n        />\n        <Checkbox\n          id='fieldset-checkbox-lg-3'\n          name='test_checkbox_lg'\n          label='Label'\n          isLarge\n        />\n        <Checkbox\n          id='fieldset-checkbox-lg-4'\n          name='test_checkbox_lg'\n          label='Label'\n          isLarge\n        />\n      </Fieldset>\n    </div>\n  </form>\n);",
+          "template": [
+            "const LargeTargetWithCheckboxes = (arguments_) => (\n  <form className='o-form'>\n    <div className='o-form__group'>\n      <Fieldset {...arguments_}>\n        <Checkbox\n          id='fieldset-checkbox-lg-1'\n          name='test_checkbox_lg'\n          label='Label'\n          isLarge\n        />\n        <Checkbox\n          id='fieldset-checkbox-lg-2'\n          name='test_checkbox_lg'\n          label='Label'\n          isLarge\n        />\n        <Checkbox\n          id='fieldset-checkbox-lg-3'\n          name='test_checkbox_lg'\n          label='Label'\n          isLarge\n        />\n        <Checkbox\n          id='fieldset-checkbox-lg-4'\n          name='test_checkbox_lg'\n          label='Label'\n          isLarge\n        />\n      </Fieldset>\n    </div>\n  </form>\n);"
+          ]
+        },
+        "components-draft-fieldsets--large-target-with-radio-buttons": {
+          "id": "components-draft-fieldsets--large-target-with-radio-buttons",
+          "name": "Large target area with radio buttons",
+          "snippet": "const LargeTargetWithRadioButtons = (arguments_) => (\n  <form className='o-form'>\n    <div className='o-form__group'>\n      <Fieldset {...arguments_}>\n        <RadioButton\n          id='fieldset-radio-lg-1'\n          name='test_radio_lg'\n          label='Label'\n          isLarge\n          value='1'\n        />\n        <RadioButton\n          id='fieldset-radio-lg-2'\n          name='test_radio_lg'\n          label='Label'\n          isLarge\n          value='0'\n        />\n        <RadioButton\n          id='fieldset-radio-lg-3'\n          name='test_radio_lg'\n          label='Label'\n          isLarge\n          value='0'\n        />\n        <RadioButton\n          id='fieldset-radio-lg-4'\n          name='test_radio_lg'\n          label='Label'\n          isLarge\n          value='0'\n        />\n      </Fieldset>\n    </div>\n  </form>\n);",
+          "template": [
+            "const LargeTargetWithRadioButtons = (arguments_) => (\n  <form className='o-form'>\n    <div className='o-form__group'>\n      <Fieldset {...arguments_}>\n        <RadioButton\n          id='fieldset-radio-lg-1'\n          name='test_radio_lg'\n          label='Label'\n          isLarge\n          value='1'\n        />\n        <RadioButton\n          id='fieldset-radio-lg-2'\n          name='test_radio_lg'\n          label='Label'\n          isLarge\n          value='0'\n        />\n        <RadioButton\n          id='fieldset-radio-lg-3'\n          name='test_radio_lg'\n          label='Label'\n          isLarge\n          value='0'\n        />\n        <RadioButton\n          id='fieldset-radio-lg-4'\n          name='test_radio_lg'\n          label='Label'\n          isLarge\n          value='0'\n        />\n      </Fieldset>\n    </div>\n  </form>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

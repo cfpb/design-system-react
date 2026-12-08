@@ -1,0 +1,21 @@
+{
+  "components": {
+    "components-draft-layout-wrapper": {
+      "id": "components-draft-layout-wrapper",
+      "name": "Layout.Wrapper",
+      "path": "./src/components/layout/layout-wrapper.stories.tsx",
+      "import": "import { Layout } from '@cfpb/design-system-react';",
+      "stories": {
+        "components-draft-layout-wrapper--wrapper": {
+          "id": "components-draft-layout-wrapper--wrapper",
+          "name": "Wrapper",
+          "snippet": "const Wrapper = ({ children }) => (\n  <Layout.Main>\n    <Layout.Wrapper>{children}</Layout.Wrapper>\n  </Layout.Main>\n);",
+          "template": [
+            "const Wrapper = ({ children }) => (\n  <Layout.Main>\n    <Layout.Wrapper>{children}</Layout.Wrapper>\n  </Layout.Main>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

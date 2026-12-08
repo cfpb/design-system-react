@@ -1,0 +1,325 @@
+{
+  "components": {
+    "components-draft-icons": {
+      "id": "components-draft-icons",
+      "path": "./src/components/icon/icon.stories.tsx",
+      "name": "Icon",
+      "description": "CFPB DS Icon\n\nhttps://cfpb.github.io/design-system/foundation/iconography",
+      "jsDocTags": {
+        "param": [
+          "name Canonical icon name",
+          "alt Alt text for image",
+          "ariaLabel Labels the SVG for accessibility",
+          "ariaLabelledby ID of element that labels the SVG for accessibility",
+          "ariaDescribedby ID of element that describes the SVG for accessibility",
+          "isPresentational Is SVG purely presentational and should be ignored by screen readers?",
+          "hasBg With background?",
+          "size Match the icon size to a specified HTML element or provide a custom size. By default the icon size is determined by it's parent element's font-size."
+        ],
+        "returns": [
+          "JSXElement"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Icon",
+        "exportName": "Icon",
+        "filePath": "src/components/icon/icon.tsx",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "IconProperties",
+              "fileName": "src/components/icon/icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IconProperties",
+                "fileName": "src/components/icon/icon.tsx"
+              }
+            ]
+          },
+          "alt": {
+            "name": "alt",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "name"
+            },
+            "parent": {
+              "name": "IconProperties",
+              "fileName": "src/components/icon/icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IconProperties",
+                "fileName": "src/components/icon/icon.tsx"
+              }
+            ]
+          },
+          "ariaLabel": {
+            "name": "ariaLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "IconProperties",
+              "fileName": "src/components/icon/icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IconProperties",
+                "fileName": "src/components/icon/icon.tsx"
+              }
+            ]
+          },
+          "ariaLabelledby": {
+            "name": "ariaLabelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "IconProperties",
+              "fileName": "src/components/icon/icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IconProperties",
+                "fileName": "src/components/icon/icon.tsx"
+              }
+            ]
+          },
+          "ariaDescribedby": {
+            "name": "ariaDescribedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "IconProperties",
+              "fileName": "src/components/icon/icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IconProperties",
+                "fileName": "src/components/icon/icon.tsx"
+              }
+            ]
+          },
+          "isPresentational": {
+            "name": "isPresentational",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "IconProperties",
+              "fileName": "src/components/icon/icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IconProperties",
+                "fileName": "src/components/icon/icon.tsx"
+              }
+            ]
+          },
+          "hasBg": {
+            "name": "hasBg",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "IconProperties",
+              "fileName": "src/components/icon/icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IconProperties",
+                "fileName": "src/components/icon/icon.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'inherit'"
+            },
+            "parent": {
+              "name": "IconProperties",
+              "fileName": "src/components/icon/icon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IconProperties",
+                "fileName": "src/components/icon/icon.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "alt": {
+          "name": "alt",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "name"
+            }
+          }
+        },
+        "ariaLabel": {
+          "name": "ariaLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "ariaLabelledby": {
+          "name": "ariaLabelledby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "ariaDescribedby": {
+          "name": "ariaDescribedby",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "isPresentational": {
+          "name": "isPresentational",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "hasBg": {
+          "name": "hasBg",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'inherit'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "components": {
+    "components-verified-taglines": {
+      "id": "components-verified-taglines",
+      "name": "TaglineComponent",
+      "path": "./src/components/tagline/tagline.stories.tsx",
+      "import": "import { TaglineComponent } from '@cfpb/design-system-react';",
+      "stories": {
+        "components-verified-taglines--standard": {
+          "id": "components-verified-taglines--standard",
+          "name": "Standard",
+          "snippet": "const Standard = () => <TaglineComponent />;",
+          "template": [
+            "const Standard = () => <TaglineComponent",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-verified-taglines--large": {
+          "id": "components-verified-taglines--large",
+          "name": "Large",
+          "snippet": "const Large = () => <TaglineComponent isLarge />;",
+          "template": [
+            "const Large = () => <TaglineComponent",
+            {
+              "kind": "attr",
+              "arg": "isLarge",
+              "text": " isLarge",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isLarge"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

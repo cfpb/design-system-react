@@ -1,0 +1,29 @@
+{
+  "components": {
+    "components-draft-breadcrumbs": {
+      "id": "components-draft-breadcrumbs",
+      "name": "Breadcrumb",
+      "path": "./src/components/breadcrumb/breadcrumb.stories.tsx",
+      "import": "import { Breadcrumb } from '@cfpb/design-system-react';",
+      "stories": {
+        "components-draft-breadcrumbs--default": {
+          "id": "components-draft-breadcrumbs--default",
+          "name": "Breadcrumb",
+          "snippet": "const Default = (properties) => <Breadcrumb {...properties} />;",
+          "template": [
+            "const Default = (properties) => <Breadcrumb {...properties} />;"
+          ]
+        },
+        "components-draft-breadcrumbs--crumb": {
+          "id": "components-draft-breadcrumbs--crumb",
+          "name": "Crumb",
+          "snippet": "const Crumb = (properties) => <Breadcrumb {...properties} />;",
+          "template": [
+            "const Crumb = (properties) => <Breadcrumb {...properties} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

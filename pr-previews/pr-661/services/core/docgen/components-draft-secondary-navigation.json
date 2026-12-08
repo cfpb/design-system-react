@@ -1,0 +1,139 @@
+{
+  "components": {
+    "components-draft-secondary-navigation": {
+      "id": "components-draft-secondary-navigation",
+      "path": "./src/components/secondary-nav/secondary-nav.stories.tsx",
+      "name": "SecondaryNav",
+      "description": "Markup and classes match cfgov `secondary-nav.html` / `SecondaryNav.js` on\nconsumerfinance.gov (FlyoutMenu + MaxHeightTransition are not initialized here;\nmobile expand/collapse follows `aria-expanded` on `.o-secondary-nav__header`).\n\nTypography and spacing live in `secondary-nav.scss` (cfgov organism): DS math from\n`$base-font-size-px` produces **em** (e.g. header padding, 1.125em parent links) and\n**rem** (header label), not px in this file.",
+      "jsDocTags": {
+        "see": [
+          "https://github.com/cfpb/consumerfinance.gov/blob/main/cfgov/v1/jinja2/v1/includes/organisms/secondary-nav.html",
+          "https://github.com/cfpb/consumerfinance.gov/blob/main/cfgov/unprocessed/css/organisms/secondary-nav.scss"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "SecondaryNav",
+        "exportName": "SecondaryNav",
+        "filePath": "src/components/secondary-nav/secondary-nav.tsx",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "SecondaryNavItem[]",
+              "element": {
+                "name": "SecondaryNavItem"
+              }
+            },
+            "description": "Array of navigation items. Each item can be marked active for the current page.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SecondaryNavProperties",
+              "fileName": "src/components/secondary-nav/secondary-nav.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SecondaryNavProperties",
+                "fileName": "src/components/secondary-nav/secondary-nav.tsx"
+              }
+            ]
+          },
+          "ariaLabel": {
+            "name": "ariaLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible label for the nav landmark. Matches cfgov gettext('Section').",
+            "defaultValue": {
+              "value": "'Section'"
+            },
+            "parent": {
+              "name": "SecondaryNavProperties",
+              "fileName": "src/components/secondary-nav/secondary-nav.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SecondaryNavProperties",
+                "fileName": "src/components/secondary-nav/secondary-nav.tsx"
+              }
+            ]
+          },
+          "mobileToggleLabel": {
+            "name": "mobileToggleLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Label for the mobile header. Matches cfgov _('Navigate this section').",
+            "defaultValue": {
+              "value": "'Navigate this section'"
+            },
+            "parent": {
+              "name": "SecondaryNavProperties",
+              "fileName": "src/components/secondary-nav/secondary-nav.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SecondaryNavProperties",
+                "fileName": "src/components/secondary-nav/secondary-nav.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "Array of navigation items. Each item can be marked active for the current page.",
+          "type": {
+            "required": true,
+            "raw": "SecondaryNavItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SecondaryNavItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "SecondaryNavItem[]"
+            }
+          }
+        },
+        "ariaLabel": {
+          "name": "ariaLabel",
+          "description": "Accessible label for the nav landmark. Matches cfgov gettext('Section').",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Section'"
+            }
+          }
+        },
+        "mobileToggleLabel": {
+          "name": "mobileToggleLabel",
+          "description": "Label for the mobile header. Matches cfgov _('Navigate this section').",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Navigate this section'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

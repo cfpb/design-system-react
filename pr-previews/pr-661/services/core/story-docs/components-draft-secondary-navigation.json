@@ -1,0 +1,138 @@
+{
+  "components": {
+    "components-draft-secondary-navigation": {
+      "id": "components-draft-secondary-navigation",
+      "name": "SecondaryNav",
+      "path": "./src/components/secondary-nav/secondary-nav.stories.tsx",
+      "import": "import { SecondaryNav } from '@cfpb/design-system-react';",
+      "stories": {
+        "components-draft-secondary-navigation--basic-menu-no-children": {
+          "id": "components-draft-secondary-navigation--basic-menu-no-children",
+          "name": "Basic",
+          "snippet": "const BasicMenuNoChildren = () => (\n  <SecondaryNav\n    items={[\n      { to: '#', label: 'Section A' },\n      { to: '#', label: 'Section B' },\n      { to: '#', label: 'Section C' },\n    ]}\n  />\n);",
+          "template": [
+            "const BasicMenuNoChildren = () => (\n  <SecondaryNav",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { to: '#', label: 'Section A' },\n      { to: '#', label: 'Section B' },\n      { to: '#', label: 'Section C' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-draft-secondary-navigation--basic-menu-no-children-one-active": {
+          "id": "components-draft-secondary-navigation--basic-menu-no-children-one-active",
+          "name": "One active item",
+          "snippet": "const BasicMenuNoChildrenOneActive = () => (\n  <SecondaryNav\n    items={[\n      { to: '#', label: 'Section A' },\n      { to: '#', label: 'Section B', isActive: true },\n      { to: '#', label: 'Section C' },\n    ]}\n  />\n);",
+          "template": [
+            "const BasicMenuNoChildrenOneActive = () => (\n  <SecondaryNav",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { to: '#', label: 'Section A' },\n      { to: '#', label: 'Section B', isActive: true },\n      { to: '#', label: 'Section C' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-draft-secondary-navigation--menu-with-children-no-active": {
+          "id": "components-draft-secondary-navigation--menu-with-children-no-active",
+          "name": "With children",
+          "snippet": "const MenuWithChildrenNoActive = () => (\n  <SecondaryNav\n    items={[\n      {\n        label: 'Section 1',\n        to: '#',\n        children: [\n          { to: '#', label: 'Item A' },\n          { to: '#', label: 'Item B' },\n        ],\n      },\n      { to: '#', label: 'Section 2' },\n      { to: '#', label: 'Section 3' },\n    ]}\n  />\n);",
+          "template": [
+            "const MenuWithChildrenNoActive = () => (\n  <SecondaryNav",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      {\n        label: 'Section 1',\n        to: '#',\n        children: [\n          { to: '#', label: 'Item A' },\n          { to: '#', label: 'Item B' },\n        ],\n      },\n      { to: '#', label: 'Section 2' },\n      { to: '#', label: 'Section 3' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-draft-secondary-navigation--menu-with-children-active-parent": {
+          "id": "components-draft-secondary-navigation--menu-with-children-active-parent",
+          "name": "With children, active parent",
+          "snippet": "const MenuWithChildrenActiveParent = () => (\n  <SecondaryNav\n    items={[\n      {\n        label: 'Section 1',\n        to: '#',\n        isActive: true,\n        children: [\n          { to: '#', label: 'Item A' },\n          { to: '#', label: 'Item B' },\n        ],\n      },\n      { to: '#', label: 'Section 2' },\n    ]}\n  />\n);",
+          "template": [
+            "const MenuWithChildrenActiveParent = () => (\n  <SecondaryNav",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      {\n        label: 'Section 1',\n        to: '#',\n        isActive: true,\n        children: [\n          { to: '#', label: 'Item A' },\n          { to: '#', label: 'Item B' },\n        ],\n      },\n      { to: '#', label: 'Section 2' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-draft-secondary-navigation--menu-with-children-active-child": {
+          "id": "components-draft-secondary-navigation--menu-with-children-active-child",
+          "name": "With children, active child",
+          "snippet": "const MenuWithChildrenActiveChild = () => (\n  <SecondaryNav\n    items={[\n      {\n        label: 'Section 1',\n        to: '#',\n        children: [\n          { to: '#', label: 'Item A', isActive: true },\n          { to: '#', label: 'Item B' },\n          { to: '#', label: 'Item C' },\n        ],\n      },\n      { to: '#', label: 'Section 2' },\n      { to: '#', label: 'Section 3' },\n    ]}\n  />\n);",
+          "template": [
+            "const MenuWithChildrenActiveChild = () => (\n  <SecondaryNav",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      {\n        label: 'Section 1',\n        to: '#',\n        children: [\n          { to: '#', label: 'Item A', isActive: true },\n          { to: '#', label: 'Item B' },\n          { to: '#', label: 'Item C' },\n        ],\n      },\n      { to: '#', label: 'Section 2' },\n      { to: '#', label: 'Section 3' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

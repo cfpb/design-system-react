@@ -1,0 +1,177 @@
+{
+  "components": {
+    "components-draft-layout-main": {
+      "id": "components-draft-layout-main",
+      "path": "./src/components/layout/layout-main.stories.tsx",
+      "name": "Layout.Main",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Layout.Main",
+        "exportName": "default",
+        "filePath": "src/components/layout/layout.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "Element | Element[]"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LayoutMainProperties",
+              "fileName": "src/components/layout/layout-main.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LayoutMainProperties",
+                "fileName": "src/components/layout/layout-main.tsx"
+              }
+            ]
+          },
+          "classes": {
+            "name": "classes",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "LayoutMainProperties",
+              "fileName": "src/components/layout/layout-main.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LayoutMainProperties",
+                "fileName": "src/components/layout/layout-main.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'main'"
+            },
+            "parent": {
+              "name": "LayoutMainProperties",
+              "fileName": "src/components/layout/layout-main.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LayoutMainProperties",
+                "fileName": "src/components/layout/layout-main.tsx"
+              }
+            ]
+          },
+          "layout": {
+            "name": "layout",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"1-3\" | \"2-1\"",
+              "value": [
+                {
+                  "value": "\"1-3\""
+                },
+                {
+                  "value": "\"2-1\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'2-1'"
+            },
+            "parent": {
+              "name": "LayoutMainProperties",
+              "fileName": "src/components/layout/layout-main.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LayoutMainProperties",
+                "fileName": "src/components/layout/layout-main.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Element | Element[]"
+          },
+          "table": {
+            "type": {
+              "summary": "Element | Element[]"
+            }
+          }
+        },
+        "classes": {
+          "name": "classes",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'main'"
+            }
+          }
+        },
+        "layout": {
+          "name": "layout",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"1-3\" | \"2-1\"",
+            "name": "enum",
+            "value": [
+              "1-3",
+              "2-1"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"1-3\" | \"2-1\""
+            },
+            "defaultValue": {
+              "summary": "'2-1'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

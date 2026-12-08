@@ -1,0 +1,56 @@
+{
+  "components": {
+    "components-draft-layout-wrapper": {
+      "id": "components-draft-layout-wrapper",
+      "path": "./src/components/layout/layout-wrapper.stories.tsx",
+      "name": "Layout.Wrapper",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Layout.Wrapper",
+        "exportName": "default",
+        "filePath": "src/components/layout/layout.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "(string | Element | Element[]) & ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LayoutWrapperProperties",
+              "fileName": "src/components/layout/layout-wrapper.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LayoutWrapperProperties",
+                "fileName": "src/components/layout/layout-wrapper.tsx"
+              },
+              {
+                "name": "DOMAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "(string | Element | Element[]) & ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(string | Element | Element[]) & ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}
