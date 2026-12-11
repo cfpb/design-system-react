@@ -11,7 +11,9 @@ const TaglineComponent = (properties: TaglineProperties): ReactElement => {
 };
 
 const taglineSource = (isLarge?: boolean): string =>
-  isLarge ? '<cfpb-tagline isLarge></cfpb-tagline>' : '<cfpb-tagline></cfpb-tagline>';
+  isLarge
+    ? '<cfpb-tagline isLarge></cfpb-tagline>'
+    : '<cfpb-tagline></cfpb-tagline>';
 
 const meta = {
   title: 'Components (Verified)/Taglines',
