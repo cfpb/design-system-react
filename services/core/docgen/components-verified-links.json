@@ -1,0 +1,340 @@
+{
+  "components": {
+    "components-verified-links": {
+      "id": "components-verified-links",
+      "path": "./src/components/link/link.stories.tsx",
+      "name": "Link",
+      "description": "Links are navigational elements that connect users to other locations, either on the current page or to a different\npage or site. In contrast, buttons are used to signal important actions.\n\nSource: https://cfpb.github.io/design-system/components/links",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Link",
+        "exportName": "default",
+        "filePath": "src/components/link/link.tsx",
+        "props": {
+          "isButton": {
+            "name": "isButton",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the link should be rendered as a button.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "LinkProperties",
+              "fileName": "src/components/link/link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkProperties",
+                "fileName": "src/components/link/link.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Any children to render within the link. Allows you to wrap any node with anchor tag",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkProperties",
+              "fileName": "src/components/link/link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkProperties",
+                "fileName": "src/components/link/link.tsx"
+              }
+            ]
+          },
+          "to": {
+            "name": "to",
+            "required": true,
+            "type": {
+              "name": "string | undefined"
+            },
+            "description": "The link's destination URL.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkProperties",
+              "fileName": "src/components/link/link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkProperties",
+                "fileName": "src/components/link/link.tsx"
+              }
+            ]
+          },
+          "iconLeft": {
+            "name": "iconLeft",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Name of icon to display left of link text",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkProperties",
+              "fileName": "src/components/link/link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkProperties",
+                "fileName": "src/components/link/link.tsx"
+              }
+            ]
+          },
+          "iconRight": {
+            "name": "iconRight",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Name of icon to display right of link text",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkProperties",
+              "fileName": "src/components/link/link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkProperties",
+                "fileName": "src/components/link/link.tsx"
+              }
+            ]
+          },
+          "isJump": {
+            "name": "isJump",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the link is a standalone link",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "LinkProperties",
+              "fileName": "src/components/link/link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkProperties",
+                "fileName": "src/components/link/link.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The link's text content, not required if children are provided",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkProperties",
+              "fileName": "src/components/link/link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkProperties",
+                "fileName": "src/components/link/link.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLAnchorElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkProperties",
+              "fileName": "src/components/link/link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkProperties",
+                "fileName": "src/components/link/link.tsx"
+              }
+            ]
+          },
+          "type": {
+            "name": "type",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"destructive\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"destructive\""
+                }
+              ]
+            },
+            "description": "What type of link should be rendered",
+            "defaultValue": {
+              "value": "'default'"
+            },
+            "parent": {
+              "name": "LinkProperties",
+              "fileName": "src/components/link/link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkProperties",
+                "fileName": "src/components/link/link.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "isButton": {
+          "name": "isButton",
+          "description": "Whether the link should be rendered as a button.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Any children to render within the link. Allows you to wrap any node with anchor tag",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "to": {
+          "name": "to",
+          "description": "The link's destination URL.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | undefined"
+            }
+          }
+        },
+        "iconLeft": {
+          "name": "iconLeft",
+          "description": "Name of icon to display left of link text",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "iconRight": {
+          "name": "iconRight",
+          "description": "Name of icon to display right of link text",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "isJump": {
+          "name": "isJump",
+          "description": "Whether the link is a standalone link",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "The link's text content, not required if children are provided",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLAnchorElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLAnchorElement> | undefined"
+            }
+          }
+        },
+        "type": {
+          "name": "type",
+          "description": "What type of link should be rendered",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"destructive\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "destructive"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"destructive\""
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

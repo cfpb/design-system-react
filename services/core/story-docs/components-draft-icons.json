@@ -1,0 +1,109 @@
+{
+  "components": {
+    "components-draft-icons": {
+      "id": "components-draft-icons",
+      "name": "Icon",
+      "path": "./src/components/icon/icon.stories.tsx",
+      "import": "import { Heading, Icon } from '@cfpb/design-system-react';",
+      "stories": {
+        "components-draft-icons--icon-plain": {
+          "id": "components-draft-icons--icon-plain",
+          "name": "Icon Plain",
+          "snippet": "const IconPlain = (): ReactElement => (\n  <span style={biggerIcon}>\n    <Icon name='approved' />\n  </span>\n);",
+          "template": [
+            "const IconPlain = (): ReactElement => (\n  <span style={biggerIcon}>\n    <Icon name='approved' />\n  </span>\n);"
+          ]
+        },
+        "components-draft-icons--icon-with-background": {
+          "id": "components-draft-icons--icon-with-background",
+          "name": "Icon With Background",
+          "snippet": "const IconWithBackground = (): ReactElement => (\n  <span style={biggerIcon}>\n    <Icon name='approved' hasBg />\n  </span>\n);",
+          "template": [
+            "const IconWithBackground = (): ReactElement => (\n  <span style={biggerIcon}>\n    <Icon name='approved' hasBg />\n  </span>\n);"
+          ]
+        },
+        "components-draft-icons--navigation-icons": {
+          "id": "components-draft-icons--navigation-icons",
+          "name": "Navigation Icons",
+          "snippet": "const NavigationIcons = (): ReactElement => (\n  <IconTable>{makeRows(navigationIcons)}</IconTable>\n);",
+          "template": [
+            "const NavigationIcons = (): ReactElement => (\n  <IconTable>{makeRows(navigationIcons)}</IconTable>\n);"
+          ]
+        },
+        "components-draft-icons--status-icons": {
+          "id": "components-draft-icons--status-icons",
+          "name": "Status Icons",
+          "snippet": "const StatusIcons = (): ReactElement => (\n  <IconTable>{makeRows(statusIcons)}</IconTable>\n);",
+          "template": [
+            "const StatusIcons = (): ReactElement => (\n  <IconTable>{makeRows(statusIcons)}</IconTable>\n);"
+          ]
+        },
+        "components-draft-icons--social-sharing-icons": {
+          "id": "components-draft-icons--social-sharing-icons",
+          "name": "Social Sharing Icons",
+          "snippet": "const SocialSharingIcons = (): ReactElement => (\n  <IconTable>{makeRows(socialIcons)}</IconTable>\n);",
+          "template": [
+            "const SocialSharingIcons = (): ReactElement => (\n  <IconTable>{makeRows(socialIcons)}</IconTable>\n);"
+          ]
+        },
+        "components-draft-icons--communication-icons": {
+          "id": "components-draft-icons--communication-icons",
+          "name": "Communication Icons",
+          "snippet": "const CommunicationIcons = (): ReactElement => (\n  <IconTable>{makeRows(communicationIcons)}</IconTable>\n);",
+          "template": [
+            "const CommunicationIcons = (): ReactElement => (\n  <IconTable>{makeRows(communicationIcons)}</IconTable>\n);"
+          ]
+        },
+        "components-draft-icons--number-icons": {
+          "id": "components-draft-icons--number-icons",
+          "name": "Number Icons",
+          "snippet": "const NumberIcons = (): ReactElement => (\n  <IconTable>{makeRows(numberIcons)}</IconTable>\n);",
+          "template": [
+            "const NumberIcons = (): ReactElement => (\n  <IconTable>{makeRows(numberIcons)}</IconTable>\n);"
+          ]
+        },
+        "components-draft-icons--document-icons": {
+          "id": "components-draft-icons--document-icons",
+          "name": "Document Icons",
+          "snippet": "const DocumentIcons = (): ReactElement => (\n  <IconTable>{makeRows(documentIcons)}</IconTable>\n);",
+          "template": [
+            "const DocumentIcons = (): ReactElement => (\n  <IconTable>{makeRows(documentIcons)}</IconTable>\n);"
+          ]
+        },
+        "components-draft-icons--financial-products-services-and-concept-icons": {
+          "id": "components-draft-icons--financial-products-services-and-concept-icons",
+          "name": "Financial Products Services And Concept Icons",
+          "snippet": "const FinancialProductsServicesAndConceptIcons = (): ReactElement => (\n  <IconTable>{makeRows(financialIcons)}</IconTable>\n);",
+          "template": [
+            "const FinancialProductsServicesAndConceptIcons = (): ReactElement => (\n  <IconTable>{makeRows(financialIcons)}</IconTable>\n);"
+          ]
+        },
+        "components-draft-icons--expense-icons": {
+          "id": "components-draft-icons--expense-icons",
+          "name": "Expense Icons",
+          "snippet": "const ExpenseIcons = (): ReactElement => (\n  <IconTable>{makeRows(expenseIcons)}</IconTable>\n);",
+          "template": [
+            "const ExpenseIcons = (): ReactElement => (\n  <IconTable>{makeRows(expenseIcons)}</IconTable>\n);"
+          ]
+        },
+        "components-draft-icons--web-app-icons": {
+          "id": "components-draft-icons--web-app-icons",
+          "name": "Web App Icons",
+          "snippet": "const WebAppIcons = (): ReactElement => (\n  <IconTable>{makeRows(webIcons)}</IconTable>\n);",
+          "template": [
+            "const WebAppIcons = (): ReactElement => (\n  <IconTable>{makeRows(webIcons)}</IconTable>\n);"
+          ]
+        },
+        "components-draft-icons--icon-with-text": {
+          "id": "components-draft-icons--icon-with-text",
+          "name": "Icon with text",
+          "snippet": "const IconWithText = () => {\n  interface LevelExample {\n    type: HeadingType;\n    text: string;\n  }\n\n  const acceptableLevels: LevelExample[] = [\n    { type: '2', text: 'Auto loans' },\n    { type: '3', text: 'Bank accounts' },\n    { type: '4', text: 'Credit cards' },\n    { type: '5', text: 'Submit a complaint' },\n  ];\n\n  return (\n    <table>\n      <thead>\n        <tr>\n          <th>Text element</th>\n          <th>Icon with background</th>\n          <th>Icon without background</th>\n        </tr>\n      </thead>\n      <tbody>\n        {acceptableLevels.map(({ type, text }) => (\n          <tr key={type}>\n            <td>h{type}</td>\n            <td>\n              <Heading type={type}>\n                <Icon name='credit-card' hasBg /> {text}\n              </Heading>\n            </td>\n            <td>\n              <Heading type={type}>\n                <Icon name='credit-card' /> {text}\n              </Heading>\n            </td>\n          </tr>\n        ))}\n        <tr>\n          <td>p</td>\n          <td>\n            <p>\n              <Icon name='college' hasBg /> Student loans\n            </p>\n          </td>\n          <td>\n            <p>\n              <Icon name='college' /> Student loans\n            </p>\n          </td>\n        </tr>\n      </tbody>\n    </table>\n  );\n};",
+          "template": [
+            "const IconWithText = () => {\n  interface LevelExample {\n    type: HeadingType;\n    text: string;\n  }\n\n  const acceptableLevels: LevelExample[] = [\n    { type: '2', text: 'Auto loans' },\n    { type: '3', text: 'Bank accounts' },\n    { type: '4', text: 'Credit cards' },\n    { type: '5', text: 'Submit a complaint' },\n  ];\n\n  return (\n    <table>\n      <thead>\n        <tr>\n          <th>Text element</th>\n          <th>Icon with background</th>\n          <th>Icon without background</th>\n        </tr>\n      </thead>\n      <tbody>\n        {acceptableLevels.map(({ type, text }) => (\n          <tr key={type}>\n            <td>h{type}</td>\n            <td>\n              <Heading type={type}>\n                <Icon name='credit-card' hasBg /> {text}\n              </Heading>\n            </td>\n            <td>\n              <Heading type={type}>\n                <Icon name='credit-card' /> {text}\n              </Heading>\n            </td>\n          </tr>\n        ))}\n        <tr>\n          <td>p</td>\n          <td>\n            <p>\n              <Icon name='college' hasBg /> Student loans\n            </p>\n          </td>\n          <td>\n            <p>\n              <Icon name='college' /> Student loans\n            </p>\n          </td>\n        </tr>\n      </tbody>\n    </table>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

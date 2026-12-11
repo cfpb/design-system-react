@@ -1,0 +1,21 @@
+{
+  "components": {
+    "components-draft-layout-sidebar": {
+      "id": "components-draft-layout-sidebar",
+      "name": "Layout.Sidebar",
+      "path": "./src/components/layout/layout-sidebar.stories.tsx",
+      "import": "import { Layout } from '@cfpb/design-system-react';",
+      "stories": {
+        "components-draft-layout-sidebar--sidebar": {
+          "id": "components-draft-layout-sidebar--sidebar",
+          "name": "Sidebar",
+          "snippet": "const Sidebar = (properties) => (\n  <Layout.Main>\n    <Layout.Wrapper>\n      <Layout.Sidebar {...properties}>\n        <div>\n          <h2>Layout.Sidebar</h2>\n          <ul>\n            <li>Item 1</li>\n            <li>Item 2</li>\n            <li>Item 3</li>\n          </ul>\n        </div>\n      </Layout.Sidebar>\n      <Layout.Content>\n        <h1>Layout.Content</h1>\n        <p>\n          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quaerat\n          alias eum ut officiis optio similique explicabo cupiditate\n          architecto voluptatem nostrum recusandae, eaque consectetur iure,\n          veritatis eos, mollitia possimus error earum?\n        </p>\n      </Layout.Content>\n    </Layout.Wrapper>\n  </Layout.Main>\n);",
+          "template": [
+            "const Sidebar = (properties) => (\n  <Layout.Main>\n    <Layout.Wrapper>\n      <Layout.Sidebar {...properties}>\n        <div>\n          <h2>Layout.Sidebar</h2>\n          <ul>\n            <li>Item 1</li>\n            <li>Item 2</li>\n            <li>Item 3</li>\n          </ul>\n        </div>\n      </Layout.Sidebar>\n      <Layout.Content>\n        <h1>Layout.Content</h1>\n        <p>\n          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quaerat\n          alias eum ut officiis optio similique explicabo cupiditate\n          architecto voluptatem nostrum recusandae, eaque consectetur iure,\n          veritatis eos, mollitia possimus error earum?\n        </p>\n      </Layout.Content>\n    </Layout.Wrapper>\n  </Layout.Main>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

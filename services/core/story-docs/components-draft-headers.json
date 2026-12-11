@@ -1,0 +1,29 @@
+{
+  "components": {
+    "components-draft-headers": {
+      "id": "components-draft-headers",
+      "name": "Header",
+      "path": "./src/components/header/header.stories.tsx",
+      "import": "import { Header } from '@cfpb/design-system-react';\nimport { ExampleLinks } from './responsive-menu';",
+      "stories": {
+        "components-draft-headers--default": {
+          "id": "components-draft-headers--default",
+          "name": "Header",
+          "snippet": "const Default = (properties) => <Header {...properties} />;",
+          "template": [
+            "const Default = (properties) => <Header {...properties} />;"
+          ]
+        },
+        "components-draft-headers--basic": {
+          "id": "components-draft-headers--basic",
+          "name": "Basic",
+          "snippet": "const Basic = (properties) => <Header {...properties} />;",
+          "template": [
+            "const Basic = (properties) => <Header {...properties} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

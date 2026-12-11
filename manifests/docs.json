@@ -1,0 +1,41 @@
+{
+  "v": 1,
+  "docs": {
+    "components-verified-checkboxes-overview--overview": {
+      "id": "components-verified-checkboxes-overview--overview",
+      "name": "Overview",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/components-verified-checkboxes-overview--overview.json#/components/components-verified-checkboxes-overview--overview/docs/components-verified-checkboxes-overview--overview"
+      },
+      "title": "Components (Verified)/Checkboxes/Overview",
+      "summary": "Checkboxes Use checkboxes when the user can select more than one option from a list. Make ..."
+    },
+    "components-draft-selects-overview--overview": {
+      "id": "components-draft-selects-overview--overview",
+      "name": "Overview",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/components-draft-selects-overview--overview.json#/components/components-draft-selects-overview--overview/docs/components-draft-selects-overview--overview"
+      },
+      "title": "Components (Draft)/Selects/Overview",
+      "summary": "Selects Selects allow users to make a single selection or multiple selections from a finit..."
+    },
+    "components-verified-text-inputs-overview--overview": {
+      "id": "components-verified-text-inputs-overview--overview",
+      "name": "Overview",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/components-verified-text-inputs-overview--overview.json#/components/components-verified-text-inputs-overview--overview/docs/components-verified-text-inputs-overview--overview"
+      },
+      "title": "Components (Verified)/Text inputs/Overview",
+      "summary": "Text inputs Text inputs allow the user to enter any combination of letters, numbers, or sy..."
+    },
+    "guides-introduction--overview": {
+      "id": "guides-introduction--overview",
+      "name": "Overview",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/guides-introduction--overview.json#/components/guides-introduction--overview/docs/guides-introduction--overview"
+      },
+      "title": "Guides/Introduction",
+      "summary": "CFPB Design System React This library contains React implementations of the [CFPB Design S..."
+    }
+  }
+}

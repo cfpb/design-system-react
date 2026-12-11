@@ -1,0 +1,1 @@
+import{a as e,n as t}from"./rolldown-runtime-Dxh6kD9_.js";import{t as n}from"./jsx-runtime-DclU3Yl9.js";import{t as r}from"./classnames-CNnCuON2.js";var i,a,o;function s(){return(s=t((()=>{i=e(r(),1),a=n(),o=({children:e,className:t,...n})=>e?(0,a.jsxs)(`small`,{className:(0,i.default)([`a-label__helper`,t]),...n,children:[`(`,e,`)`]}):null})))()}export{s as n,o as t};

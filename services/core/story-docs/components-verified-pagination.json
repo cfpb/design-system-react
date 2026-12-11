@@ -1,0 +1,131 @@
+{
+  "components": {
+    "components-verified-pagination": {
+      "id": "components-verified-pagination",
+      "name": "Pagination",
+      "path": "./src/components/pagination/pagination.stories.tsx",
+      "import": "import { Pagination } from '@cfpb/design-system-react';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-verified-pagination--base": {
+          "id": "components-verified-pagination--base",
+          "name": "Default pagination",
+          "snippet": "const Base = () => (\n  <Pagination\n    page={20}\n    pageCount={40}\n    onClickPrevious={fn()}\n    onClickNext={fn()}\n  />\n);",
+          "template": [
+            "const Base = () => (\n  <Pagination",
+            {
+              "kind": "attr",
+              "arg": "page",
+              "text": "\n    page={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "pageCount",
+              "text": "\n    pageCount={40}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClickPrevious",
+              "text": "\n    onClickPrevious={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClickNext",
+              "text": "\n    onClickNext={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "page",
+                "pageCount",
+                "onClickPrevious",
+                "onClickNext"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-verified-pagination--previous-disabled-at-min-page": {
+          "id": "components-verified-pagination--previous-disabled-at-min-page",
+          "name": "Previous button disabled on first page",
+          "snippet": "const PreviousDisabledAtMinPage = () => <Pagination page={1} pageCount={40} />;",
+          "template": [
+            "const PreviousDisabledAtMinPage = () => <Pagination",
+            {
+              "kind": "attr",
+              "arg": "page",
+              "text": " page={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "pageCount",
+              "text": " pageCount={40}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "page",
+                "pageCount"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-verified-pagination--next-disabled-at-max-page": {
+          "id": "components-verified-pagination--next-disabled-at-max-page",
+          "name": "Next button disabled on last page",
+          "snippet": "const NextDisabledAtMaxPage = () => <Pagination page={40} pageCount={40} />;",
+          "template": [
+            "const NextDisabledAtMaxPage = () => <Pagination",
+            {
+              "kind": "attr",
+              "arg": "page",
+              "text": " page={40}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "pageCount",
+              "text": " pageCount={40}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "page",
+                "pageCount"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-verified-pagination--use-pagination": {
+          "id": "components-verified-pagination--use-pagination",
+          "name": "usePagination",
+          "snippet": "const UsePagination = (): JSX.Element => {\n  const START_PAGE = 1;\n  const PER_PAGE = 2;\n  const ROW_COUNT = 6;\n\n  const paginationRows = generateTestRows(ROW_COUNT);\n\n  const usePaginationArguments = {\n    rows: paginationRows,\n    perPage: PER_PAGE,\n    startPage: START_PAGE,\n  };\n\n  const [visibleRows, paginationProperties] = usePagination(\n    usePaginationArguments,\n  );\n\n  return (\n    <>\n      <div>\n        <h4>Calling the hook</h4>\n        <pre>\n          {`const [visibleRows, paginationProperties] = usePagination({\\n`}\n          {`\\tstartPage: ${START_PAGE},\\n`}\n          {`\\tperPage: ${PER_PAGE},\\n`}\n          {`\\trows: ${JSON.stringify(paginationRows)}\\n`}\n          {`});`}\n        </pre>\n      </div>\n      <br />\n      <div>\n        <h4>\n          Output: <code>visibleRows</code>\n        </h4>\n        <pre>{JSON.stringify(visibleRows)}</pre>\n      </div>\n      <br />\n      <div>\n        <h4>\n          Output: <code>paginationProperties</code>\n        </h4>\n        <pre>{stringify(paginationProperties)}</pre>\n      </div>\n      <br />\n      <Pagination {...paginationProperties} />\n    </>\n  );\n};",
+          "template": [
+            "const UsePagination = (): JSX.Element => {\n  const START_PAGE = 1;\n  const PER_PAGE = 2;\n  const ROW_COUNT = 6;\n\n  const paginationRows = generateTestRows(ROW_COUNT);\n\n  const usePaginationArguments = {\n    rows: paginationRows,\n    perPage: PER_PAGE,\n    startPage: START_PAGE,\n  };\n\n  const [visibleRows, paginationProperties] = usePagination(\n    usePaginationArguments,\n  );\n\n  return (\n    <>\n      <div>\n        <h4>Calling the hook</h4>\n        <pre>\n          {`const [visibleRows, paginationProperties] = usePagination({\\n`}\n          {`\\tstartPage: ${START_PAGE},\\n`}\n          {`\\tperPage: ${PER_PAGE},\\n`}\n          {`\\trows: ${JSON.stringify(paginationRows)}\\n`}\n          {`});`}\n        </pre>\n      </div>\n      <br />\n      <div>\n        <h4>\n          Output: <code>visibleRows</code>\n        </h4>\n        <pre>{JSON.stringify(visibleRows)}</pre>\n      </div>\n      <br />\n      <div>\n        <h4>\n          Output: <code>paginationProperties</code>\n        </h4>\n        <pre>{stringify(paginationProperties)}</pre>\n      </div>\n      <br />\n      <Pagination {...paginationProperties} />\n    </>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

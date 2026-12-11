@@ -1,0 +1,152 @@
+{
+  "components": {
+    "components-draft-layout-content": {
+      "id": "components-draft-layout-content",
+      "path": "./src/components/layout/layout-content.stories.tsx",
+      "name": "Layout.Content",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Layout.Content",
+        "exportName": "default",
+        "filePath": "src/components/layout/layout.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "(string | Element | Element[]) & ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LayoutContentProperties",
+              "fileName": "src/components/layout/layout-content.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LayoutContentProperties",
+                "fileName": "src/components/layout/layout-content.tsx"
+              },
+              {
+                "name": "DOMAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "flushAllOnSmall": {
+            "name": "flushAllOnSmall",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LayoutContentProperties",
+              "fileName": "src/components/layout/layout-content.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LayoutContentProperties",
+                "fileName": "src/components/layout/layout-content.tsx"
+              }
+            ]
+          },
+          "flushBottom": {
+            "name": "flushBottom",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LayoutContentProperties",
+              "fileName": "src/components/layout/layout-content.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LayoutContentProperties",
+                "fileName": "src/components/layout/layout-content.tsx"
+              }
+            ]
+          },
+          "flushTopOnSmall": {
+            "name": "flushTopOnSmall",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LayoutContentProperties",
+              "fileName": "src/components/layout/layout-content.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LayoutContentProperties",
+                "fileName": "src/components/layout/layout-content.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "(string | Element | Element[]) & ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(string | Element | Element[]) & ReactNode"
+            }
+          }
+        },
+        "flushAllOnSmall": {
+          "name": "flushAllOnSmall",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "flushBottom": {
+          "name": "flushBottom",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "flushTopOnSmall": {
+          "name": "flushTopOnSmall",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

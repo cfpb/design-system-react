@@ -1,0 +1,617 @@
+{
+  "components": {
+    "components-verified-checkboxes-checkbox": {
+      "id": "components-verified-checkboxes-checkbox",
+      "path": "./src/components/checkbox/checkbox.stories.tsx",
+      "name": "Checkbox",
+      "description": "Source: https://cfpb.github.io/design-system/components/checkboxes",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Checkbox",
+        "exportName": "default",
+        "filePath": "src/components/checkbox/checkbox.tsx",
+        "props": {
+          "id": {
+            "name": "id",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Unique identifier for this checkbox",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxProperties",
+              "fileName": "src/components/checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProperties",
+                "fileName": "src/components/checkbox/checkbox.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Text that appears next to the checkbox for clarification of purpose",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxProperties",
+              "fileName": "src/components/checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProperties",
+                "fileName": "src/components/checkbox/checkbox.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Additional CSS classes applied to the checkbox's wrapper element",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxProperties",
+              "fileName": "src/components/checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProperties",
+                "fileName": "src/components/checkbox/checkbox.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "checked": {
+            "name": "checked",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Is the checkbox checked? (controlled mode). Omit for uncontrolled mode.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxProperties",
+              "fileName": "src/components/checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProperties",
+                "fileName": "src/components/checkbox/checkbox.tsx"
+              },
+              {
+                "name": "InputHTMLAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "defaultChecked": {
+            "name": "defaultChecked",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Initial checked state (uncontrolled mode only)",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CheckboxProperties",
+              "fileName": "src/components/checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProperties",
+                "fileName": "src/components/checkbox/checkbox.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "helperText": {
+            "name": "helperText",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Additional text to further clarify purpose of checkbox",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxProperties",
+              "fileName": "src/components/checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProperties",
+                "fileName": "src/components/checkbox/checkbox.tsx"
+              }
+            ]
+          },
+          "inputClassName": {
+            "name": "inputClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Additional CSS classes that will be applied to checkbox input element",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxProperties",
+              "fileName": "src/components/checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProperties",
+                "fileName": "src/components/checkbox/checkbox.tsx"
+              }
+            ]
+          },
+          "labelClassName": {
+            "name": "labelClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Additional CSS classes that will be applied to checkbox label element",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "CheckboxProperties",
+              "fileName": "src/components/checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProperties",
+                "fileName": "src/components/checkbox/checkbox.tsx"
+              }
+            ]
+          },
+          "inputRef": {
+            "name": "inputRef",
+            "required": false,
+            "type": {
+              "name": "RefObject<HTMLInputElement> | ((instance: HTMLInputElement | null) => void) | null | undefined"
+            },
+            "description": "React Ref to enable direct access and control of the input element",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxProperties",
+              "fileName": "src/components/checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProperties",
+                "fileName": "src/components/checkbox/checkbox.tsx"
+              }
+            ]
+          },
+          "isLarge": {
+            "name": "isLarge",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Apply the \"Large\" styles for this element?",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CheckboxProperties",
+              "fileName": "src/components/checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProperties",
+                "fileName": "src/components/checkbox/checkbox.tsx"
+              }
+            ]
+          },
+          "isLabelInline": {
+            "name": "isLabelInline",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Removes/Adds 'label__heading' class to the Label. When true, uses inline label style.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "CheckboxProperties",
+              "fileName": "src/components/checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProperties",
+                "fileName": "src/components/checkbox/checkbox.tsx"
+              }
+            ]
+          },
+          "isIndeterminate": {
+            "name": "isIndeterminate",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Apply indeterminate attribute to checkbox?",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CheckboxProperties",
+              "fileName": "src/components/checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProperties",
+                "fileName": "src/components/checkbox/checkbox.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "A name for this checkbox's value that can be referenced in javascript",
+            "defaultValue": {
+              "value": "id"
+            },
+            "parent": {
+              "name": "CheckboxProperties",
+              "fileName": "src/components/checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProperties",
+                "fileName": "src/components/checkbox/checkbox.tsx"
+              },
+              {
+                "name": "InputHTMLAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Is this checkbox disabled?",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CheckboxProperties",
+              "fileName": "src/components/checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProperties",
+                "fileName": "src/components/checkbox/checkbox.tsx"
+              },
+              {
+                "name": "InputHTMLAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "((event: ChangeEvent<HTMLInputElement, Element>) => void) & ChangeEventHandler<HTMLInputElement, HTMLInputElement>"
+            },
+            "description": "An event handler function that will be called when the checkbox's value is changed",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxProperties",
+              "fileName": "src/components/checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProperties",
+                "fileName": "src/components/checkbox/checkbox.tsx"
+              },
+              {
+                "name": "InputHTMLAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"error\" | \"success\" | \"warning\"",
+              "value": [
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"warning\""
+                }
+              ]
+            },
+            "description": "Border status",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxProperties",
+              "fileName": "src/components/checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProperties",
+                "fileName": "src/components/checkbox/checkbox.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "Unique identifier for this checkbox",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Text that appears next to the checkbox for clarification of purpose",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Additional CSS classes applied to the checkbox's wrapper element",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "checked": {
+          "name": "checked",
+          "description": "Is the checkbox checked? (controlled mode). Omit for uncontrolled mode.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultChecked": {
+          "name": "defaultChecked",
+          "description": "Initial checked state (uncontrolled mode only)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "helperText": {
+          "name": "helperText",
+          "description": "Additional text to further clarify purpose of checkbox",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "inputClassName": {
+          "name": "inputClassName",
+          "description": "Additional CSS classes that will be applied to checkbox input element",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelClassName": {
+          "name": "labelClassName",
+          "description": "Additional CSS classes that will be applied to checkbox label element",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "inputRef": {
+          "name": "inputRef",
+          "description": "React Ref to enable direct access and control of the input element",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "RefObject<HTMLInputElement> | ((instance: HTMLInputElement | null) => void) | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "RefObject<HTMLInputElement> | ((instance: HTMLInputElement | null) => void) | null | undefined"
+            }
+          }
+        },
+        "isLarge": {
+          "name": "isLarge",
+          "description": "Apply the \"Large\" styles for this element?",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "isLabelInline": {
+          "name": "isLabelInline",
+          "description": "Removes/Adds 'label__heading' class to the Label. When true, uses inline label style.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "isIndeterminate": {
+          "name": "isIndeterminate",
+          "description": "Apply indeterminate attribute to checkbox?",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "A name for this checkbox's value that can be referenced in javascript",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "id"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Is this checkbox disabled?",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "An event handler function that will be called when the checkbox's value is changed",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "((event: ChangeEvent<HTMLInputElement, Element>) => void) & ChangeEventHandler<HTMLInputElement, HTMLInputElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "((event: ChangeEvent<HTMLInputElement, Element>) => void) & ChangeEventHandler<HTMLInputElement, HTMLInputElement>"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Border status",
+          "type": {
+            "required": false,
+            "raw": "\"error\" | \"success\" | \"warning\"",
+            "name": "enum",
+            "value": [
+              "error",
+              "success",
+              "warning"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"error\" | \"success\" | \"warning\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

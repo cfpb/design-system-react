@@ -1,0 +1,70 @@
+{
+  "components": {
+    "components-verified-banner-us-gov": {
+      "id": "components-verified-banner-us-gov",
+      "name": "Banner",
+      "path": "./src/components/banner/banner.stories.tsx",
+      "import": "import { Banner, LanguageLink } from '@cfpb/design-system-react';\nimport { AllLanguageCodes } from './banner-language-link';",
+      "stories": {
+        "components-verified-banner-us-gov--us-gov-banner": {
+          "id": "components-verified-banner-us-gov--us-gov-banner",
+          "name": "US gov banner",
+          "snippet": "const USGovBanner = (properties) => <Banner {...properties} />;",
+          "template": [
+            "const USGovBanner = (properties) => <Banner {...properties} />;"
+          ]
+        },
+        "components-verified-banner-us-gov--us-gov-banner-with-cf-gov-links": {
+          "id": "components-verified-banner-us-gov--us-gov-banner-with-cf-gov-links",
+          "name": "US gov banner (cf.gov)",
+          "snippet": "const USGovBannerWithCFGovLinks = () => (\n  <Banner\n    links={AllLanguageCodes.filter((code) => code !== 'en').map((code) => (\n      <UnclickableLink key={code}>\n        <LanguageLink code={code} />\n      </UnclickableLink>\n    ))}\n    phoneNumber=\"1-855-411-2372\"\n    tagline={<>\n      An official website of the{' '}\n      <span className='u-nowrap'>United States government</span>\n    </>}\n  />\n);",
+          "template": [
+            "const USGovBannerWithCFGovLinks = () => (\n  <Banner",
+            {
+              "kind": "attr",
+              "arg": "links",
+              "text": "\n    links={AllLanguageCodes.filter((code) => code !== 'en').map((code) => (\n      <UnclickableLink key={code}>\n        <LanguageLink code={code} />\n      </UnclickableLink>\n    ))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "phoneNumber",
+              "text": "\n    phoneNumber=\"1-855-411-2372\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tagline",
+              "text": "\n    tagline={<>\n      An official website of the{' '}\n      <span className='u-nowrap'>United States government</span>\n    </>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "links",
+                "phoneNumber",
+                "tagline"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `UnclickableLink` could not be resolved statically."
+        },
+        "components-verified-banner-us-gov--us-gov-banner-with-links": {
+          "id": "components-verified-banner-us-gov--us-gov-banner-with-links",
+          "name": "US gov banner (with generic links)",
+          "snippet": "const USGovBannerWithLinks = (properties) => <Banner {...properties} />;",
+          "template": [
+            "const USGovBannerWithLinks = (properties) => <Banner {...properties} />;"
+          ],
+          "warning": "Incomplete snippet: `UnclickableLink` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

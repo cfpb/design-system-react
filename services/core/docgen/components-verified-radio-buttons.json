@@ -1,0 +1,378 @@
+{
+  "components": {
+    "components-verified-radio-buttons": {
+      "id": "components-verified-radio-buttons",
+      "path": "./src/components/radio-button/radio-button.stories.tsx",
+      "name": "RadioButton",
+      "description": "Use radio buttons when the user can select exactly one option from a group. Avoid long lists of radio buttons (usually no more than 6-8 options). When there are more than two options, stack radio buttons vertically. Use [checkboxes](https://cfpb.github.io/design-system/components/checkboxes) when the user can select more than one option from a group.\n\nSource: https://cfpb.github.io/design-system/components/radio-buttons",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "RadioButton",
+        "exportName": "RadioButton",
+        "filePath": "src/components/radio-button/radio-button.tsx",
+        "props": {
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "InputHTMLAttributes",
+              "fileName": "node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "InputHTMLAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              },
+              {
+                "name": "RadioProperties",
+                "fileName": "src/components/radio-button/radio-button.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "id"
+            },
+            "parent": {
+              "name": "InputHTMLAttributes",
+              "fileName": "node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "InputHTMLAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              },
+              {
+                "name": "RadioProperties",
+                "fileName": "src/components/radio-button/radio-button.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HTMLAttributes",
+              "fileName": "node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "HTMLAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              },
+              {
+                "name": "RadioProperties",
+                "fileName": "src/components/radio-button/radio-button.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HTMLAttributes",
+              "fileName": "node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "HTMLAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              },
+              {
+                "name": "RadioProperties",
+                "fileName": "src/components/radio-button/radio-button.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioProperties",
+              "fileName": "src/components/radio-button/radio-button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioProperties",
+                "fileName": "src/components/radio-button/radio-button.tsx"
+              }
+            ]
+          },
+          "helperText": {
+            "name": "helperText",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioProperties",
+              "fileName": "src/components/radio-button/radio-button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioProperties",
+                "fileName": "src/components/radio-button/radio-button.tsx"
+              }
+            ]
+          },
+          "inputRef": {
+            "name": "inputRef",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLInputElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioProperties",
+              "fileName": "src/components/radio-button/radio-button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioProperties",
+                "fileName": "src/components/radio-button/radio-button.tsx"
+              }
+            ]
+          },
+          "isLarge": {
+            "name": "isLarge",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "RadioProperties",
+              "fileName": "src/components/radio-button/radio-button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioProperties",
+                "fileName": "src/components/radio-button/radio-button.tsx"
+              }
+            ]
+          },
+          "labelClassName": {
+            "name": "labelClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioProperties",
+              "fileName": "src/components/radio-button/radio-button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioProperties",
+                "fileName": "src/components/radio-button/radio-button.tsx"
+              }
+            ]
+          },
+          "isLabelInline": {
+            "name": "isLabelInline",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Removes/Adds 'label__heading' class to the Label. When true, uses inline label style.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "RadioProperties",
+              "fileName": "src/components/radio-button/radio-button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioProperties",
+                "fileName": "src/components/radio-button/radio-button.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "id"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "helperText": {
+          "name": "helperText",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "inputRef": {
+          "name": "inputRef",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLInputElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLInputElement> | undefined"
+            }
+          }
+        },
+        "isLarge": {
+          "name": "isLarge",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "labelClassName": {
+          "name": "labelClassName",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "isLabelInline": {
+          "name": "isLabelInline",
+          "description": "Removes/Adds 'label__heading' class to the Label. When true, uses inline label style.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "components": {
+    "components-draft-dividers": {
+      "id": "components-draft-dividers",
+      "path": "./src/components/divider/divider.stories.tsx",
+      "name": "Divider",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Divider",
+        "exportName": "Divider",
+        "filePath": "src/components/divider/divider.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

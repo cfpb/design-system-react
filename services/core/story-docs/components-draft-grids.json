@@ -1,0 +1,180 @@
+{
+  "components": {
+    "components-draft-grids": {
+      "id": "components-draft-grids",
+      "name": "Grid.Wrapper",
+      "path": "./src/components/grid/grid.stories.tsx",
+      "import": "import { Grid } from '@cfpb/design-system-react';",
+      "stories": {
+        "components-draft-grids--standard-grid": {
+          "id": "components-draft-grids--standard-grid",
+          "name": "Standard Grid",
+          "snippet": "const StandardGrid = () => (\n  <Grid.Wrapper demo className=\"\">\n    <>\n      <Grid.Row>\n        <Grid.Column width={1}>\n          <p>1</p>\n        </Grid.Column>\n        <Grid.Column width={1}>\n          <p>1</p>\n        </Grid.Column>\n        <Grid.Column width={1}>\n          <p>1</p>\n        </Grid.Column>\n        <Grid.Column width={1}>\n          <p>1</p>\n        </Grid.Column>\n        <Grid.Column width={1}>\n          <p>1</p>\n        </Grid.Column>\n        <Grid.Column width={1}>\n          <p>1</p>\n        </Grid.Column>\n        <Grid.Column width={1}>\n          <p>1</p>\n        </Grid.Column>\n        <Grid.Column width={1}>\n          <p>1</p>\n        </Grid.Column>\n        <Grid.Column width={1}>\n          <p>1</p>\n        </Grid.Column>\n        <Grid.Column width={1}>\n          <p>1</p>\n        </Grid.Column>\n        <Grid.Column width={1}>\n          <p>1</p>\n        </Grid.Column>\n        <Grid.Column width={1}>\n          <p>1</p>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={2}>\n          <p>2</p>\n        </Grid.Column>\n        <Grid.Column width={2}>\n          <p>2</p>\n        </Grid.Column>\n        <Grid.Column width={2}>\n          <p>2</p>\n        </Grid.Column>\n        <Grid.Column width={2}>\n          <p>2</p>\n        </Grid.Column>\n        <Grid.Column width={2}>\n          <p>2</p>\n        </Grid.Column>\n        <Grid.Column width={2}>\n          <p>2</p>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={2}>\n          <p>2</p>\n        </Grid.Column>\n        <Grid.Column width={3}>\n          <p>3</p>\n        </Grid.Column>\n        <Grid.Column width={2}>\n          <p>2</p>\n        </Grid.Column>\n        <Grid.Column width={3}>\n          <p>3</p>\n        </Grid.Column>\n        <Grid.Column width={2}>\n          <p>2</p>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={3}>\n          <p>3</p>\n        </Grid.Column>\n        <Grid.Column width={3}>\n          <p>3</p>\n        </Grid.Column>\n        <Grid.Column width={3}>\n          <p>3</p>\n        </Grid.Column>\n        <Grid.Column width={3}>\n          <p>3</p>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={4}>\n          <p>4</p>\n        </Grid.Column>\n        <Grid.Column width={4}>\n          <p>4</p>\n        </Grid.Column>\n        <Grid.Column width={4}>\n          <p>4</p>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={6}>\n          <p>6</p>\n        </Grid.Column>\n        <Grid.Column width={6}>\n          <p>6</p>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={12}>\n          <p>12</p>\n        </Grid.Column>\n      </Grid.Row>\n    </>\n  </Grid.Wrapper>\n);",
+          "template": [
+            "const StandardGrid = () => (\n  <Grid.Wrapper",
+            {
+              "kind": "attr",
+              "arg": "demo",
+              "text": " demo",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "demo",
+                "className",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <Grid.Row>\n        <Grid.Column width={1}>\n          <p>1</p>\n        </Grid.Column>\n        <Grid.Column width={1}>\n          <p>1</p>\n        </Grid.Column>\n        <Grid.Column width={1}>\n          <p>1</p>\n        </Grid.Column>\n        <Grid.Column width={1}>\n          <p>1</p>\n        </Grid.Column>\n        <Grid.Column width={1}>\n          <p>1</p>\n        </Grid.Column>\n        <Grid.Column width={1}>\n          <p>1</p>\n        </Grid.Column>\n        <Grid.Column width={1}>\n          <p>1</p>\n        </Grid.Column>\n        <Grid.Column width={1}>\n          <p>1</p>\n        </Grid.Column>\n        <Grid.Column width={1}>\n          <p>1</p>\n        </Grid.Column>\n        <Grid.Column width={1}>\n          <p>1</p>\n        </Grid.Column>\n        <Grid.Column width={1}>\n          <p>1</p>\n        </Grid.Column>\n        <Grid.Column width={1}>\n          <p>1</p>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={2}>\n          <p>2</p>\n        </Grid.Column>\n        <Grid.Column width={2}>\n          <p>2</p>\n        </Grid.Column>\n        <Grid.Column width={2}>\n          <p>2</p>\n        </Grid.Column>\n        <Grid.Column width={2}>\n          <p>2</p>\n        </Grid.Column>\n        <Grid.Column width={2}>\n          <p>2</p>\n        </Grid.Column>\n        <Grid.Column width={2}>\n          <p>2</p>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={2}>\n          <p>2</p>\n        </Grid.Column>\n        <Grid.Column width={3}>\n          <p>3</p>\n        </Grid.Column>\n        <Grid.Column width={2}>\n          <p>2</p>\n        </Grid.Column>\n        <Grid.Column width={3}>\n          <p>3</p>\n        </Grid.Column>\n        <Grid.Column width={2}>\n          <p>2</p>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={3}>\n          <p>3</p>\n        </Grid.Column>\n        <Grid.Column width={3}>\n          <p>3</p>\n        </Grid.Column>\n        <Grid.Column width={3}>\n          <p>3</p>\n        </Grid.Column>\n        <Grid.Column width={3}>\n          <p>3</p>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={4}>\n          <p>4</p>\n        </Grid.Column>\n        <Grid.Column width={4}>\n          <p>4</p>\n        </Grid.Column>\n        <Grid.Column width={4}>\n          <p>4</p>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={6}>\n          <p>6</p>\n        </Grid.Column>\n        <Grid.Column width={6}>\n          <p>6</p>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={12}>\n          <p>12</p>\n        </Grid.Column>\n      </Grid.Row>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </Grid.Wrapper>\n);"
+          ]
+        },
+        "components-draft-grids--nested-grid": {
+          "id": "components-draft-grids--nested-grid",
+          "name": "Nested Grid",
+          "snippet": "const NestedGrid = () => (\n  <Grid.Wrapper demo className=\"\">\n    <>\n      <Grid.Row>\n        <Grid.Column width={6}>\n          <p>6</p>\n          <Grid.Wrapper>\n            <Grid.Column width={4}>\n              <p>4</p>\n            </Grid.Column>\n            <Grid.Column width={4}>\n              <p>4</p>\n            </Grid.Column>\n            <Grid.Column width={4}>\n              <p>4</p>\n            </Grid.Column>\n          </Grid.Wrapper>\n        </Grid.Column>\n        <Grid.Column width={6}>\n          <p>6</p>\n          <Grid.Wrapper>\n            <Grid.Column width={4}>\n              <p>4</p>\n            </Grid.Column>\n            <Grid.Column width={4}>\n              <p>4</p>\n            </Grid.Column>\n            <Grid.Column width={4}>\n              <p>4</p>\n            </Grid.Column>\n          </Grid.Wrapper>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={3}>\n          <p>3</p>\n          <Grid.Wrapper>\n            <Grid.Column width={6}>\n              <p>6</p>\n            </Grid.Column>\n            <Grid.Column width={6}>\n              <p>6</p>\n            </Grid.Column>\n          </Grid.Wrapper>\n        </Grid.Column>\n        <Grid.Column width={6}>\n          <p>6</p>\n          <Grid.Wrapper>\n            <Grid.Column width={4}>\n              <p>4</p>\n            </Grid.Column>\n            <Grid.Column width={4}>\n              <p>4</p>\n            </Grid.Column>\n            <Grid.Column width={4}>\n              <p>4</p>\n            </Grid.Column>\n          </Grid.Wrapper>\n        </Grid.Column>\n        <Grid.Column width={3}>\n          <p>3</p>\n          <Grid.Wrapper>\n            <Grid.Column width={3}>\n              <p>3</p>\n            </Grid.Column>\n            <Grid.Column width={3}>\n              <p>3</p>\n            </Grid.Column>\n            <Grid.Column width={3}>\n              <p>3</p>\n            </Grid.Column>\n            <Grid.Column width={3}>\n              <p>3</p>\n            </Grid.Column>\n          </Grid.Wrapper>\n        </Grid.Column>\n      </Grid.Row>\n    </>\n  </Grid.Wrapper>\n);",
+          "template": [
+            "const NestedGrid = () => (\n  <Grid.Wrapper",
+            {
+              "kind": "attr",
+              "arg": "demo",
+              "text": " demo",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "demo",
+                "className",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <Grid.Row>\n        <Grid.Column width={6}>\n          <p>6</p>\n          <Grid.Wrapper>\n            <Grid.Column width={4}>\n              <p>4</p>\n            </Grid.Column>\n            <Grid.Column width={4}>\n              <p>4</p>\n            </Grid.Column>\n            <Grid.Column width={4}>\n              <p>4</p>\n            </Grid.Column>\n          </Grid.Wrapper>\n        </Grid.Column>\n        <Grid.Column width={6}>\n          <p>6</p>\n          <Grid.Wrapper>\n            <Grid.Column width={4}>\n              <p>4</p>\n            </Grid.Column>\n            <Grid.Column width={4}>\n              <p>4</p>\n            </Grid.Column>\n            <Grid.Column width={4}>\n              <p>4</p>\n            </Grid.Column>\n          </Grid.Wrapper>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={3}>\n          <p>3</p>\n          <Grid.Wrapper>\n            <Grid.Column width={6}>\n              <p>6</p>\n            </Grid.Column>\n            <Grid.Column width={6}>\n              <p>6</p>\n            </Grid.Column>\n          </Grid.Wrapper>\n        </Grid.Column>\n        <Grid.Column width={6}>\n          <p>6</p>\n          <Grid.Wrapper>\n            <Grid.Column width={4}>\n              <p>4</p>\n            </Grid.Column>\n            <Grid.Column width={4}>\n              <p>4</p>\n            </Grid.Column>\n            <Grid.Column width={4}>\n              <p>4</p>\n            </Grid.Column>\n          </Grid.Wrapper>\n        </Grid.Column>\n        <Grid.Column width={3}>\n          <p>3</p>\n          <Grid.Wrapper>\n            <Grid.Column width={3}>\n              <p>3</p>\n            </Grid.Column>\n            <Grid.Column width={3}>\n              <p>3</p>\n            </Grid.Column>\n            <Grid.Column width={3}>\n              <p>3</p>\n            </Grid.Column>\n            <Grid.Column width={3}>\n              <p>3</p>\n            </Grid.Column>\n          </Grid.Wrapper>\n        </Grid.Column>\n      </Grid.Row>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </Grid.Wrapper>\n);"
+          ]
+        },
+        "components-draft-grids--centered-grid": {
+          "id": "components-draft-grids--centered-grid",
+          "name": "Centered Grid",
+          "snippet": "const CenteredGrid = () => (\n  <Grid.Wrapper demo className=\"\" center>\n    <>\n      <Grid.Row>\n        <Grid.Column width={12}>\n          <p>12</p>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={8}>\n          <p>8</p>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={4}>\n          <p>4</p>\n        </Grid.Column>\n        <Grid.Column width={4}>\n          <p>4</p>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={4}>\n          <p>4</p>\n        </Grid.Column>\n      </Grid.Row>\n    </>\n  </Grid.Wrapper>\n);",
+          "template": [
+            "const CenteredGrid = () => (\n  <Grid.Wrapper",
+            {
+              "kind": "attr",
+              "arg": "demo",
+              "text": " demo",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "center",
+              "text": " center",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "demo",
+                "className",
+                "center",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <Grid.Row>\n        <Grid.Column width={12}>\n          <p>12</p>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={8}>\n          <p>8</p>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={4}>\n          <p>4</p>\n        </Grid.Column>\n        <Grid.Column width={4}>\n          <p>4</p>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={4}>\n          <p>4</p>\n        </Grid.Column>\n      </Grid.Row>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </Grid.Wrapper>\n);"
+          ]
+        },
+        "components-draft-grids--grid-col-width-enum": {
+          "id": "components-draft-grids--grid-col-width-enum",
+          "name": "Grid Col Width Enum",
+          "snippet": "const GridColWidthEnum = () => (\n  <Grid.Wrapper demo className=\"\">\n    <>\n      <Grid.Row>\n        <Grid.Column width={Grid.Width.Quarter}>\n          <p>Quarter</p>\n        </Grid.Column>\n        <Grid.Column width={Grid.Width.ThreeQuarters}>\n          <p>ThreeQuarters</p>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={Grid.Width.Third}>\n          <p>Third</p>\n        </Grid.Column>\n        <Grid.Column width={Grid.Width.TwoThirds}>\n          <p>TwoThirds</p>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={Grid.Width.Half}>\n          <p>Half</p>\n        </Grid.Column>\n        <Grid.Column width={Grid.Width.Half}>\n          <p>Half</p>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={Grid.Width.Full}>\n          <p>Full</p>\n        </Grid.Column>\n      </Grid.Row>\n    </>\n  </Grid.Wrapper>\n);",
+          "template": [
+            "const GridColWidthEnum = () => (\n  <Grid.Wrapper",
+            {
+              "kind": "attr",
+              "arg": "demo",
+              "text": " demo",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "demo",
+                "className",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <Grid.Row>\n        <Grid.Column width={Grid.Width.Quarter}>\n          <p>Quarter</p>\n        </Grid.Column>\n        <Grid.Column width={Grid.Width.ThreeQuarters}>\n          <p>ThreeQuarters</p>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={Grid.Width.Third}>\n          <p>Third</p>\n        </Grid.Column>\n        <Grid.Column width={Grid.Width.TwoThirds}>\n          <p>TwoThirds</p>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={Grid.Width.Half}>\n          <p>Half</p>\n        </Grid.Column>\n        <Grid.Column width={Grid.Width.Half}>\n          <p>Half</p>\n        </Grid.Column>\n      </Grid.Row>\n      <Grid.Row>\n        <Grid.Column width={Grid.Width.Full}>\n          <p>Full</p>\n        </Grid.Column>\n      </Grid.Row>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </Grid.Wrapper>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

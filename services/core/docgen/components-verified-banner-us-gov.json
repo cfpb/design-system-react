@@ -1,0 +1,172 @@
+{
+  "components": {
+    "components-verified-banner-us-gov": {
+      "id": "components-verified-banner-us-gov",
+      "path": "./src/components/banner/banner.stories.tsx",
+      "name": "Banner",
+      "description": "The US gov banner identifies official websites of government organizations in the United States. It helps visitors understand whether a website is official and secure.\n\nSource: <a href='https://cfpb.github.io/design-system/components/banner-us-gov' target='_blank'> https://cfpb.github.io/design-system/components/banner-us-gov</a>",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Banner",
+        "exportName": "Banner",
+        "filePath": "src/components/banner/banner.tsx",
+        "props": {
+          "isHorizontal": {
+            "name": "isHorizontal",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "BannerProperties",
+              "fileName": "src/components/banner/banner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BannerProperties",
+                "fileName": "src/components/banner/banner.tsx"
+              }
+            ]
+          },
+          "links": {
+            "name": "links",
+            "required": false,
+            "type": {
+              "name": "Element[]",
+              "element": {
+                "name": "Element"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "BannerProperties",
+              "fileName": "src/components/banner/banner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BannerProperties",
+                "fileName": "src/components/banner/banner.tsx"
+              }
+            ]
+          },
+          "phoneNumber": {
+            "name": "phoneNumber",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BannerProperties",
+              "fileName": "src/components/banner/banner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BannerProperties",
+                "fileName": "src/components/banner/banner.tsx"
+              }
+            ]
+          },
+          "tagline": {
+            "name": "tagline",
+            "required": false,
+            "type": {
+              "name": "string | Element | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "(\n    <>\n      An official website of the{' '}\n      <span className='u-nowrap'>United States government</span>\n    </>\n  )"
+            },
+            "parent": {
+              "name": "BannerProperties",
+              "fileName": "src/components/banner/banner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BannerProperties",
+                "fileName": "src/components/banner/banner.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "isHorizontal": {
+          "name": "isHorizontal",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "links": {
+          "name": "links",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "Element[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Element"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "Element[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "phoneNumber": {
+          "name": "phoneNumber",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "tagline": {
+          "name": "tagline",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | Element | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | Element | undefined"
+            },
+            "defaultValue": {
+              "summary": "(\n    <>\n      An official website of the{' '}\n      <span className='u-nowrap'>United States government</span>\n    </>\n  )"
+            }
+          }
+        }
+      }
+    }
+  }
+}

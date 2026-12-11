@@ -1,0 +1,90 @@
+{
+  "components": {
+    "components-verified-wells": {
+      "id": "components-verified-wells",
+      "path": "./src/components/well/well.stories.tsx",
+      "name": "WellContainer",
+      "description": "Wells are used to highlight specific information within a designated section of a page. This breaks up the flow of content on the page and helps to emphasize and set apart the content that is included. They are generally used on <a href=\"https://cfpb.github.io/design-system/pages/browse-pages\">browse</a>, <a href=\"https://cfpb.github.io/design-system/pages/learn-pages\">learn</a>, and <a href=\"https://cfpb.github.io/design-system/pages/document-detail-pages\">document detail pages</a>.\n\nSource: https://cfpb.github.io/design-system/patterns/wells",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "WellContainer",
+        "exportName": "WellContainer",
+        "filePath": "src/components/well/well.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "string | Element | (string | Element | null)[] | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "WellContainerProperties",
+              "fileName": "src/components/well/well.tsx"
+            },
+            "declarations": [
+              {
+                "name": "WellContainerProperties",
+                "fileName": "src/components/well/well.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "WellContainerProperties",
+              "fileName": "src/components/well/well.tsx"
+            },
+            "declarations": [
+              {
+                "name": "WellContainerProperties",
+                "fileName": "src/components/well/well.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | Element | (string | Element | null)[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | Element | (string | Element | null)[] | undefined"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        }
+      }
+    }
+  }
+}

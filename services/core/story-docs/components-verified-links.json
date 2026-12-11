@@ -1,0 +1,62 @@
+{
+  "components": {
+    "components-verified-links": {
+      "id": "components-verified-links",
+      "name": "Link",
+      "path": "./src/components/link/link.stories.tsx",
+      "import": "import { DSRContext, Heading, Link, List, ListLink } from '@cfpb/design-system-react';",
+      "stories": {
+        "components-verified-links--inline": {
+          "id": "components-verified-links--inline",
+          "name": "Inline",
+          "snippet": "const Inline = () => (\n  <p>\n    Here&apos;s the default <Link to='/#' label='inline link' /> style.\n  </p>\n);",
+          "template": [
+            "const Inline = () => (\n  <p>\n    Here&apos;s the default <Link to='/#' label='inline link' /> style.\n  </p>\n);"
+          ]
+        },
+        "components-verified-links--standalone": {
+          "id": "components-verified-links--standalone",
+          "name": "Standalone",
+          "snippet": "const Standalone = (arguments_) => (\n  <Link {...arguments_} to='/#' isJump label='Standalone link' />\n);",
+          "template": [
+            "const Standalone = (arguments_) => (\n  <Link {...arguments_} to='/#' isJump label='Standalone link' />\n);"
+          ]
+        },
+        "components-verified-links--with-icon": {
+          "id": "components-verified-links--with-icon",
+          "name": "With icon",
+          "snippet": "const WithIcon = () => (\n  <>\n    <Heading type='4'>Inline</Heading>\n    <p>\n      The document icon should emphasize a link that contains a{' '}\n      <Link\n        to={DefaultArguments.args.to}\n        label='file or document'\n        iconRight='download'\n      />\n      . The external link icon is used to emphasize a link to a{' '}\n      <Link\n        to={DefaultArguments.args.to}\n        label='non-CFPB webpage'\n        iconRight='external-link'\n      />\n      .\n    </p>\n    <Heading type='4'>Standalone</Heading>\n    <p>\n      <Link\n        isJump\n        to='https://www.example.com'\n        iconLeft='left'\n        label='Go back'\n      />\n    </p>\n    <p>\n      <Link\n        isJump\n        to='https://www.example.com'\n        label='Continue'\n        iconRight='right'\n      />\n    </p>\n    <p>\n      <Link\n        isJump\n        to='https://www.example.com'\n        label='External link'\n        iconRight='external-link'\n      />\n    </p>\n    <p>\n      <Link\n        isJump\n        to='https://www.example.com'\n        label='Document or file'\n        iconRight='document'\n      />\n    </p>\n  </>\n);",
+          "template": [
+            "const WithIcon = () => (\n  <>\n    <Heading type='4'>Inline</Heading>\n    <p>\n      The document icon should emphasize a link that contains a{' '}\n      <Link\n        to={DefaultArguments.args.to}\n        label='file or document'\n        iconRight='download'\n      />\n      . The external link icon is used to emphasize a link to a{' '}\n      <Link\n        to={DefaultArguments.args.to}\n        label='non-CFPB webpage'\n        iconRight='external-link'\n      />\n      .\n    </p>\n    <Heading type='4'>Standalone</Heading>\n    <p>\n      <Link\n        isJump\n        to='https://www.example.com'\n        iconLeft='left'\n        label='Go back'\n      />\n    </p>\n    <p>\n      <Link\n        isJump\n        to='https://www.example.com'\n        label='Continue'\n        iconRight='right'\n      />\n    </p>\n    <p>\n      <Link\n        isJump\n        to='https://www.example.com'\n        label='External link'\n        iconRight='external-link'\n      />\n    </p>\n    <p>\n      <Link\n        isJump\n        to='https://www.example.com'\n        label='Document or file'\n        iconRight='document'\n      />\n    </p>\n  </>\n);"
+          ]
+        },
+        "components-verified-links--listlink": {
+          "id": "components-verified-links--listlink",
+          "name": "List",
+          "snippet": "const Listlink = () => (\n  <List isLinks>\n    <ListLink to='/#' label='List item 1' />\n    <ListLink to='/#' label='List item 2' />\n    <ListLink to='/#' label='List item 3' />\n  </List>\n);",
+          "template": [
+            "const Listlink = () => (\n  <List isLinks>\n    <ListLink to='/#' label='List item 1' />\n    <ListLink to='/#' label='List item 2' />\n    <ListLink to='/#' label='List item 3' />\n  </List>\n);"
+          ]
+        },
+        "components-verified-links--destructive": {
+          "id": "components-verified-links--destructive",
+          "name": "Destructive",
+          "snippet": "const Destructive = () => <Link to='/#' type='destructive' label='Destructive link' />;",
+          "template": [
+            "const Destructive = () => <Link to='/#' type='destructive' label='Destructive link' />;"
+          ]
+        },
+        "components-verified-links--link-with-custom-link-component": {
+          "id": "components-verified-links--link-with-custom-link-component",
+          "name": "Link using custom component",
+          "snippet": "const LinkWithCustomLinkComponent = () => <Link to='/#' label='Link using custom link component' />;",
+          "template": [
+            "const LinkWithCustomLinkComponent = () => <Link to='/#' label='Link using custom link component' />;"
+          ],
+          "description": "You can configure the DSR to use a router library's link component by wrapping your app\nin the DSRContext provider and setting a `LinkComponent` value.\nYour custom link component will be output instead of the default anchor element\neverywhere the DSR's Link component is used.\n\nExample usage:\n\n \\<DSRContext value={{LinkComponent: YourRouterLinkComponent}} >\n   App content\n \\</DSRContext>"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

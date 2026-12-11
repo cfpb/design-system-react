@@ -1,0 +1,366 @@
+{
+  "components": {
+    "components-draft-alerts": {
+      "id": "components-draft-alerts",
+      "path": "./src/components/alert/alert.stories.tsx",
+      "name": "Alert",
+      "description": "Alerts draw a user’s attention to a change in the status of a form or page. Form-level alerts reflect a user or system action and appear below the form title. Field-level alerts appear inline with input fields and can highlight successful submissions, errors that need to be corrected, or details to know before submitting a form.\n\nSource: https://cfpb.github.io/design-system/components/alerts",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Alert",
+        "exportName": "Alert",
+        "filePath": "src/components/alert/alert.tsx",
+        "props": {
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"error\" | \"info\" | \"success\" | \"warning\" | \"loading\"",
+              "value": [
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "\"loading\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'info'"
+            },
+            "parent": {
+              "name": "AlertProperties",
+              "fileName": "src/components/alert/alert.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertProperties",
+                "fileName": "src/components/alert/alert.tsx"
+              }
+            ]
+          },
+          "message": {
+            "name": "message",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AlertProperties",
+              "fileName": "src/components/alert/alert.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertProperties",
+                "fileName": "src/components/alert/alert.tsx"
+              }
+            ]
+          },
+          "headingLevel": {
+            "name": "headingLevel",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\"",
+              "value": [
+                {
+                  "value": "\"h1\""
+                },
+                {
+                  "value": "\"h2\""
+                },
+                {
+                  "value": "\"h3\""
+                },
+                {
+                  "value": "\"h4\""
+                },
+                {
+                  "value": "\"h5\""
+                },
+                {
+                  "value": "\"h6\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AlertProperties",
+              "fileName": "src/components/alert/alert.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertProperties",
+                "fileName": "src/components/alert/alert.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AlertProperties",
+              "fileName": "src/components/alert/alert.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertProperties",
+                "fileName": "src/components/alert/alert.tsx"
+              },
+              {
+                "name": "DOMAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "links": {
+            "name": "links",
+            "required": false,
+            "type": {
+              "name": "AlertLinkProperties[]",
+              "element": {
+                "name": "AlertLinkProperties"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AlertProperties",
+              "fileName": "src/components/alert/alert.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertProperties",
+                "fileName": "src/components/alert/alert.tsx"
+              }
+            ]
+          },
+          "isVisible": {
+            "name": "isVisible",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "AlertProperties",
+              "fileName": "src/components/alert/alert.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertProperties",
+                "fileName": "src/components/alert/alert.tsx"
+              }
+            ]
+          },
+          "isFieldLevel": {
+            "name": "isFieldLevel",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "AlertProperties",
+              "fileName": "src/components/alert/alert.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertProperties",
+                "fileName": "src/components/alert/alert.tsx"
+              }
+            ]
+          },
+          "showIcon": {
+            "name": "showIcon",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "AlertProperties",
+              "fileName": "src/components/alert/alert.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AlertProperties",
+                "fileName": "src/components/alert/alert.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "status": {
+          "name": "status",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"error\" | \"info\" | \"success\" | \"warning\" | \"loading\"",
+            "name": "enum",
+            "value": [
+              "error",
+              "info",
+              "success",
+              "warning",
+              "loading"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"error\" | \"info\" | \"success\" | \"warning\" | \"loading\""
+            },
+            "defaultValue": {
+              "summary": "'info'"
+            }
+          }
+        },
+        "message": {
+          "name": "message",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "headingLevel": {
+          "name": "headingLevel",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\"",
+            "name": "enum",
+            "value": [
+              "h1",
+              "h2",
+              "h3",
+              "h4",
+              "h5",
+              "h6"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\""
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "links": {
+          "name": "links",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "AlertLinkProperties[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "AlertLinkProperties"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "AlertLinkProperties[]"
+            }
+          }
+        },
+        "isVisible": {
+          "name": "isVisible",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "isFieldLevel": {
+          "name": "isFieldLevel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "showIcon": {
+          "name": "showIcon",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        }
+      }
+    }
+  }
+}

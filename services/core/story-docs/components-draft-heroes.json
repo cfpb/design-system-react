@@ -1,0 +1,172 @@
+{
+  "components": {
+    "components-draft-heroes": {
+      "id": "components-draft-heroes",
+      "name": "Hero",
+      "path": "./src/components/hero/hero.stories.tsx",
+      "import": "import { Hero } from '@cfpb/design-system-react';",
+      "stories": {
+        "components-draft-heroes--with-illustration": {
+          "id": "components-draft-heroes--with-illustration",
+          "name": "With illustration",
+          "snippet": "const WithIllustration = () => (\n  <Hero\n    heading=\"41 characters max for a one-line heading\"\n    image=\"https://cfpb.github.io/design-system/images/uploads/design_system_illustration_hero_example.png\"\n    subheading=\"This text has a recommended count of 165-186 characters (three lines at 1230px) following a one-line heading and 108-124 characters (two lines at 1230px) following a two-line heading.\"\n    backgroundColor=\"#d4e7e6\"\n  />\n);",
+          "template": [
+            "const WithIllustration = () => (\n  <Hero",
+            {
+              "kind": "attr",
+              "arg": "heading",
+              "text": "\n    heading=\"41 characters max for a one-line heading\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image=\"https://cfpb.github.io/design-system/images/uploads/design_system_illustration_hero_example.png\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "subheading",
+              "text": "\n    subheading=\"This text has a recommended count of 165-186 characters (three lines at 1230px) following a one-line heading and 108-124 characters (two lines at 1230px) following a two-line heading.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "backgroundColor",
+              "text": "\n    backgroundColor=\"#d4e7e6\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "heading",
+                "image",
+                "subheading",
+                "backgroundColor"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-draft-heroes--with-photograph": {
+          "id": "components-draft-heroes--with-photograph",
+          "name": "With photograph",
+          "snippet": "const WithPhotograph = () => (\n  <Hero\n    heading=\"41 characters max for a one-line heading\"\n    image=\"https://cfpb.github.io/design-system/images/uploads/design_system_photo_hero_example.png\"\n    subheading=\"This text has a recommended count of 165-186 characters (three lines at 1230px) following a one-line heading and 108-124 characters (two lines at 1230px) following a two-line heading.\"\n    backgroundColor=\"#f7f8f9\"\n    imageIsPhoto\n    mobileImage=\"https://cfpb.github.io/design-system/images/uploads/design_system_photo_hero_sm_example.jpg\"\n  />\n);",
+          "template": [
+            "const WithPhotograph = () => (\n  <Hero",
+            {
+              "kind": "attr",
+              "arg": "heading",
+              "text": "\n    heading=\"41 characters max for a one-line heading\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image=\"https://cfpb.github.io/design-system/images/uploads/design_system_photo_hero_example.png\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "subheading",
+              "text": "\n    subheading=\"This text has a recommended count of 165-186 characters (three lines at 1230px) following a one-line heading and 108-124 characters (two lines at 1230px) following a two-line heading.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "backgroundColor",
+              "text": "\n    backgroundColor=\"#f7f8f9\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "imageIsPhoto",
+              "text": "\n    imageIsPhoto",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mobileImage",
+              "text": "\n    mobileImage=\"https://cfpb.github.io/design-system/images/uploads/design_system_photo_hero_sm_example.jpg\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "heading",
+                "image",
+                "subheading",
+                "backgroundColor",
+                "imageIsPhoto",
+                "mobileImage"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-draft-heroes--with-knockout-text": {
+          "id": "components-draft-heroes--with-knockout-text",
+          "name": "With knockout text",
+          "snippet": "const WithKnockoutText = () => (\n  <Hero\n    heading=\"41 characters max for a one-line heading\"\n    image=\"https://cfpb.github.io/design-system/images/uploads/design_system_knockout_hero_example.png\"\n    subheading=\"This text has a recommended count of 165-186 characters (three lines at 1230px) following a one-line heading and 108-124 characters (two lines at 1230px) following a two-line heading.\"\n    backgroundColor=\"#207676\"\n    isKnockout\n  />\n);",
+          "template": [
+            "const WithKnockoutText = () => (\n  <Hero",
+            {
+              "kind": "attr",
+              "arg": "heading",
+              "text": "\n    heading=\"41 characters max for a one-line heading\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image=\"https://cfpb.github.io/design-system/images/uploads/design_system_knockout_hero_example.png\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "subheading",
+              "text": "\n    subheading=\"This text has a recommended count of 165-186 characters (three lines at 1230px) following a one-line heading and 108-124 characters (two lines at 1230px) following a two-line heading.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "backgroundColor",
+              "text": "\n    backgroundColor=\"#207676\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isKnockout",
+              "text": "\n    isKnockout",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "heading",
+                "image",
+                "subheading",
+                "backgroundColor",
+                "isKnockout"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

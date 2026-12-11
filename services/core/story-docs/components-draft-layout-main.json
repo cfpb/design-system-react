@@ -1,0 +1,29 @@
+{
+  "components": {
+    "components-draft-layout-main": {
+      "id": "components-draft-layout-main",
+      "name": "Layout.Main",
+      "path": "./src/components/layout/layout-main.stories.tsx",
+      "import": "import { Layout } from '@cfpb/design-system-react';",
+      "stories": {
+        "components-draft-layout-main--layout-2-1": {
+          "id": "components-draft-layout-main--layout-2-1",
+          "name": "Layout 2 1",
+          "snippet": "const Layout_2_1 = (properties) => (\n  <Layout.Main {...properties}>\n    <Layout.Wrapper>\n      <Layout.Content>\n        <h1>Content</h1>\n        <p>\n          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quaerat\n          alias eum ut officiis optio similique explicabo cupiditate\n          architecto voluptatem nostrum recusandae, eaque consectetur iure,\n          veritatis eos, mollitia possimus error earum?\n        </p>\n      </Layout.Content>\n      <Layout.Sidebar>\n        <div>\n          <h2>Sidebar</h2>\n          <ul>\n            <li>Item 1</li>\n            <li>Item 2</li>\n            <li>Item 3</li>\n          </ul>\n        </div>\n      </Layout.Sidebar>\n    </Layout.Wrapper>\n  </Layout.Main>\n);",
+          "template": [
+            "const Layout_2_1 = (properties) => (\n  <Layout.Main {...properties}>\n    <Layout.Wrapper>\n      <Layout.Content>\n        <h1>Content</h1>\n        <p>\n          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quaerat\n          alias eum ut officiis optio similique explicabo cupiditate\n          architecto voluptatem nostrum recusandae, eaque consectetur iure,\n          veritatis eos, mollitia possimus error earum?\n        </p>\n      </Layout.Content>\n      <Layout.Sidebar>\n        <div>\n          <h2>Sidebar</h2>\n          <ul>\n            <li>Item 1</li>\n            <li>Item 2</li>\n            <li>Item 3</li>\n          </ul>\n        </div>\n      </Layout.Sidebar>\n    </Layout.Wrapper>\n  </Layout.Main>\n);"
+          ]
+        },
+        "components-draft-layout-main--layout-1-3": {
+          "id": "components-draft-layout-main--layout-1-3",
+          "name": "Layout 1 3",
+          "snippet": "const Layout_1_3 = (properties) => (\n  <Layout.Main {...properties}>\n    <Layout.Wrapper>\n      <Layout.Sidebar>\n        <div>\n          <h2>Sidebar</h2>\n          <ul>\n            <li>Item 1</li>\n            <li>Item 2</li>\n            <li>Item 3</li>\n          </ul>\n        </div>\n      </Layout.Sidebar>\n      <Layout.Content>\n        <h1>Content</h1>\n        <p>\n          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quaerat\n          alias eum ut officiis optio similique explicabo cupiditate\n          architecto voluptatem nostrum recusandae, eaque consectetur iure,\n          veritatis eos, mollitia possimus error earum?\n        </p>\n      </Layout.Content>\n    </Layout.Wrapper>\n  </Layout.Main>\n);",
+          "template": [
+            "const Layout_1_3 = (properties) => (\n  <Layout.Main {...properties}>\n    <Layout.Wrapper>\n      <Layout.Sidebar>\n        <div>\n          <h2>Sidebar</h2>\n          <ul>\n            <li>Item 1</li>\n            <li>Item 2</li>\n            <li>Item 3</li>\n          </ul>\n        </div>\n      </Layout.Sidebar>\n      <Layout.Content>\n        <h1>Content</h1>\n        <p>\n          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quaerat\n          alias eum ut officiis optio similique explicabo cupiditate\n          architecto voluptatem nostrum recusandae, eaque consectetur iure,\n          veritatis eos, mollitia possimus error earum?\n        </p>\n      </Layout.Content>\n    </Layout.Wrapper>\n  </Layout.Main>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
