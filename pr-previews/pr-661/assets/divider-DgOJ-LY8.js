@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{t}from"./jsx-runtime-DclU3Yl9.js";var n,r;function i(){return(i=e((()=>{n=t(),r=({className:e=``,...t})=>(0,n.jsx)(`div`,{className:`content__line ${e}`,...t})})))()}export{i as n,r as t};
